@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PXSJ0B0HWM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-PXSJ0B0HWM');
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.php?s=32">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon.php?s=16">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon.php?s=180">
+    <meta name="theme-color" content="#0a0b0e">
+    <meta name="p:domain_verify" content="f5d1e0a3f42814fe944b17c2af75097c"/>
+
+    <title>How to Sideload &amp; Install .IPA Files on iPhone and… — ModKy</title>
+<meta name="description" content="Step-by-step technical walkthrough and video tutorial for signing and installing .IPA games on iOS 16, iOS 17, and iOS 18+ using Sideloadly, AltStore…" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<link rel="canonical" href="https://modky.com/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to Sideload &amp; Install .IPA Files on iPhone and… — ModKy" />
+<meta property="og:description" content="Step-by-step technical walkthrough and video tutorial for signing and installing .IPA games on iOS 16, iOS 17, and iOS 18+ using Sideloadly, AltStore…" />
+<meta property="og:url" content="https://modky.com/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026" />
+<meta property="og:site_name" content="ModKy" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" />
+<meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Sideload & Install .IPA Files on iPhone and iPad Without Jailbreak (2026 Guide)", "description": "Step-by-step technical walkthrough and video tutorial for signing and installing .IPA games on iOS 16, iOS 17, and iOS 18+ using Sideloadly, AltStore, SideStore, and Feather without jailbreak.", "url": "https://modky.com/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026", "datePublished": "2026-11-12T12:00:00+00:00", "dateModified": "2026-11-28T01:00:00+00:00", "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1200&q=82", "author": {"@type": "Person", "name": "Jack Harris"}, "publisher": {"@type": "Organization", "name": "ModKy", "url": "https://modky.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Sideload IPA with Sideloadly Wireless & USB (Windows / macOS Walkthrough)", "description": "Step-by-step technical walkthrough and video tutorial for signing and installing .IPA games on iOS 16, iOS 17, and iOS 18+ using Sideloadly, AltStore, SideStore, and Feather without jailbreak.", "thumbnailUrl": ["https://i.ytimg.com/vi/vqTsavQc3lQ/hqdefault.jpg"], "uploadDate": "2026-11-12T12:00:00+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/vqTsavQc3lQ"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does sideloading an .IPA file void my Apple warranty or jailbreak iOS?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sideloading through Sideloadly, AltStore, or SideStore uses Apple's standard Xcode personal provisioning profile mechanism. Nothing in the iOS kernel or root filesystem is altered, and deleting the app removes it completely."}}, {"@type": "Question", "name": "Why can I only install 3 .IPA apps at once on a free Apple ID?", "acceptedAnswer": {"@type": "Answer", "text": "Apple limits free personal developer accounts to 3 active provisioned app bundles per device and 10 total App IDs per rolling 7-day window. Using Sideloadly drops AltStore's own app slot so all 3 slots can be games, or you can use SparseBox/LiveContainer on supported iOS versions."}}, {"@type": "Question", "name": "What happens to my game saves after 7 days?", "acceptedAnswer": {"@type": "Answer", "text": "Your save files remain stored inside the app sandbox as long as you do not uninstall the app. Re-signing the same bundle ID over the expired icon immediately unlocks the app with your progress intact."}}, {"@type": "Question", "name": "Can I sideload .IPA files without owning a PC at all?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you use a personal developer certificate (.p12 + .mobileprovision) inside Feather or ESign, or if you reside in a region supporting notarized third-party marketplaces."}}]}</script>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        .bg-surface { background-color: var(--app-surface); }
+        .bg-surface-2 { background-color: var(--app-surface-2); }
+        .border-app { border-color: var(--app-border); }
+        .text-primary { color: var(--app-text); }
+        .text-secondary { color: var(--app-text-secondary); }
+        .text-muted { color: var(--app-text-muted); }
+
+        .editorial-grid-bg {
+            background-image:
+                linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+        body.light-mode .editorial-grid-bg {
+            background-image:
+                linear-gradient(to right, rgba(15,23,42,0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(15,23,42,0.035) 1px, transparent 1px);
+        }
+
+        .toc-list a.active {
+            color: var(--app-accent);
+            font-weight: 700;
+            border-left-color: var(--app-accent);
+        }
+        .vid-tab-btn.active {
+            background-color: var(--app-accent);
+            color: #ffffff;
+            border-color: var(--app-accent);
+        }
+        #read-progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2.5px;
+            width: 0%;
+            background: var(--app-accent);
+            z-index: 9999;
+            transition: width 0.08s linear;
+        }
+        ::-webkit-scrollbar { display: none !important; }
+        * { scrollbar-width: none !important; }
+    </style>
+</head>
+<body>
+
+<div id="read-progress-bar"></div>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+(function() {
+    const savedTheme = localStorage.getItem('wl_theme');
+    if (savedTheme === 'light') {
+        document.documentElement.classList.add('light-mode');
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('light-mode');
+        });
+    }
+})();
+// Centralized Tailwind Play Config Design Tokens + Crisp Typography System
+if (typeof tailwind !== 'undefined') {
+    tailwind.config = {
+        theme: {
+            extend: {
+                fontFamily: {
+                    sans: ['"DM Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    display: ['"Space Grotesk"', '"DM Sans"', 'sans-serif'],
+                    mono: ['"JetBrains Mono"', 'monospace'],
+                },
+                colors: {
+                    appbg: 'var(--app-bg)',
+                    appsurface: 'var(--app-surface)',
+                    appsurface2: 'var(--app-surface-2)',
+                    appborder: 'var(--app-border)',
+                    apptext: 'var(--app-text)',
+                    appsecondary: 'var(--app-text-secondary)',
+                    appmuted: 'var(--app-text-muted)',
+                    appaccent: 'var(--app-accent)',
+                    appaccentHover: 'var(--app-accent-hover)',
+                }
+            }
+        }
+    };
+}
+window.handleSearch = window.handleSearch || ((val) => {
+    if (window.location.pathname !== '/' && window.location.pathname !== '/index.php') {
+        window.location.href = '/?search=' + encodeURIComponent(val);
+    }
+});
+window.switchTab = window.switchTab || ((tabName) => {
+    window.location.href = tabName === 'home' ? '/' : '/?tab=' + encodeURIComponent(tabName);
+});
+window.openPage = window.openPage || ((pageName) => {
+    window.location.href = '/' + encodeURIComponent(pageName);
+});
+window.goToGame = window.goToGame || ((id, slug) => {
+    window.location.href = '/' + slug;
+});
+window.navMenuGo = (target) => {
+    if (typeof window.closeMobileDrawer === 'function') window.closeMobileDrawer();
+    if (target === 'blog') {
+        window.location.href = '/blog';
+        return;
+    }
+    // If on /blog or another standalone PHP script, navigate cleanly to main SPA
+    if (!document.getElementById('screen-home')) {
+        window.location.href = target === 'home' ? '/' : '/?tab=' + encodeURIComponent(target);
+        return;
+    }
+    // Clear active search input & filters so clicking menu buttons ALWAYS works cleanly
+    const sInp = document.getElementById('search-input');
+    if (sInp && sInp.value) {
+        sInp.value = '';
+        const cBtn = document.getElementById('search-cancel-btn');
+        if (cBtn) cBtn.classList.add('hidden');
+    }
+    const sDrop = document.getElementById('search-suggestions-dropdown');
+    if (sDrop) sDrop.classList.add('hidden');
+    if (typeof window.closeLocker === 'function') window.closeLocker();
+    if (typeof window.closePageModal === 'function') window.closePageModal();
+    if (typeof window.closeModal === 'function') window.closeModal('detail-modal');
+    if (target === 'games') {
+        window.activeSectionFilter = null;
+        window.activeLibrary = 'games';
+    } else if (target === 'apps') {
+        window.activeSectionFilter = null;
+        window.activeLibrary = 'apps';
+    }
+    window.switchTab(target, true);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
+// Smart Normalized + Gamer Alias + Typo-Tolerant Search Matcher
+window.wlNormStr = (s) => String(s || '')
+    .toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[®™©]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+
+window.wlEditDist = (a, b) => {
+    if (a === b) return 0;
+    const la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > 2) return 99;
+    const dp = Array.from({ length: la + 1 }, (_, i) => i);
+    for (let j = 1; j <= lb; j++) {
+        let prev = dp[0];
+        dp[0] = j;
+        for (let i = 1; i <= la; i++) {
+            const tmp = dp[i];
+            dp[i] = a[i - 1] === b[j - 1] ? prev : 1 + Math.min(prev, dp[i], dp[i - 1]);
+            prev = tmp;
+        }
+    }
+    return dp[la];
+};
+
+window.wlExpandAliases = (normQ) => {
+    const map = {
+        'cod': 'call of duty mobile',
+        'codm': 'call of duty mobile',
+        'cod mobile': 'call of duty mobile',
+        'call off duty': 'call of duty',
+        'call off daty': 'call of duty',
+        'call of daty': 'call of duty',
+        'warzone': 'call of duty',
+        'gta 5': 'grand theft auto v',
+        'gta v': 'grand theft auto v',
+        'gta5': 'grand theft auto v',
+        'gtav': 'grand theft auto v',
+        'gta 6': 'gta 6',
+        'gta vi': 'gta 6',
+        'gta6': 'gta 6',
+        'gta sa': 'gta san andreas',
+        'dls': 'dream league soccer',
+        'dls 26': 'dream league soccer 2026',
+        'dls26': 'dream league soccer 2026',
+        'fifa': 'ea fc mobile',
+        'fc 26': 'ea fc mobile',
+        'fc26': 'ea fc mobile',
+        'eafc': 'ea fc mobile',
+        'pes': 'efootball',
+        'coc': 'clash of clans',
+        'cr': 'clash royale',
+        'bs': 'brawl stars',
+        'ml': 'mobile legends',
+        'mlbb': 'mobile legends',
+        'ff': 'free fire',
+        'freefire': 'free fire',
+        'pubgm': 'pubg mobile',
+        'bgmi': 'pubg mobile',
+        'mcpe': 'minecraft',
+        'fnaf': 'five nights at freddy',
+        'nfs': 'need for speed',
+        'rr3': 'real racing 3',
+        'cpm': 'car parking multiplayer'
+    };
+    if (map[normQ]) return map[normQ];
+    return normQ
+        .replace(/\bcall off\b/g, 'call of')
+        .replace(/\bdaty\b/g, 'duty')
+        .replace(/\bdooty\b/g, 'duty');
+};
+
+window.wlMatchGames = (rawQuery, list) => {
+    const games = Array.isArray(list) ? list : (window.allGames || []);
+    const baseQ = window.wlNormStr(rawQuery);
+    if (!baseQ) return [];
+    const expQ = window.wlExpandAliases(baseQ);
+    const qTokens = expQ.split(' ').filter(Boolean);
+
+    const scored = [];
+    for (let i = 0; i < games.length; i++) {
+        const g = games[i];
+        const sn = window.wlNormStr(g.shortName);
+        const fn = window.wlNormStr(g.fullName);
+        const sl = window.wlNormStr(g.slug);
+        const titleBlob = `${sn} ${fn} ${sl}`;
+        let score = 0;
+
+        if (sn === expQ || sn === baseQ || sl === expQ) {
+            score = 120;
+        } else if (sn.startsWith(expQ) || sn.startsWith(baseQ)) {
+            score = 100;
+        } else if (sn.includes(expQ) || fn.includes(expQ) || sl.includes(expQ)) {
+            score = 85;
+        } else if (qTokens.length > 0) {
+            const titleWords = titleBlob.split(' ').filter(Boolean);
+            let matchedTokens = 0;
+            for (const qt of qTokens) {
+                if (qt.length <= 2) {
+                    if (titleWords.some(tw => tw === qt || tw.startsWith(qt))) matchedTokens++;
+                } else {
+                    const maxEdits = qt.length >= 6 ? 2 : (qt.length >= 4 ? 1 : 0);
+                    const hit = titleWords.some(tw =>
+                        tw.includes(qt) ||
+                        (maxEdits > 0 && tw.length >= 3 && window.wlEditDist(qt, tw.slice(0, Math.max(tw.length, qt.length))) <= maxEdits) ||
+                        (maxEdits > 0 && tw.length >= 3 && window.wlEditDist(qt, tw) <= maxEdits)
+                    );
+                    if (hit) matchedTokens++;
+                }
+            }
+            if (matchedTokens === qTokens.length) {
+                score = 68;
+            } else if (qTokens.length >= 2 && matchedTokens >= qTokens.length - 1 && qTokens.some(t => t.length >= 4 && titleBlob.includes(t))) {
+                score = 48;
+            }
+        }
+
+        if (score === 0) {
+            const metaBlob = window.wlNormStr(`${g.category || ''} ${g.modFeatures || ''} ${g.keywords || ''}`);
+            if (metaBlob.includes(expQ)) score = 25;
+        }
+
+        if (score > 0) scored.push({ g, score });
+    }
+
+    scored.sort((a, b) => b.score - a.score || (a.g.order || 99) - (b.g.order || 99));
+    return scored.map(x => x.g);
+};
+// Crisp Shared Vector Icons (Zero Emoji Policy: Official Android Bugdroid, Apple Mark & Iconsax/Lucide UI SVGs)
+window.WL_ICONS = {
+    android: (cls = 'w-3.5 h-3.5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg>`,
+    apple: (cls = 'w-3.5 h-3.5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.17-.54 2.84-1.34z"/></svg>`,
+    clock: (cls = 'w-3.5 h-3.5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>`,
+    trending: (cls = 'w-3.5 h-3.5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>`,
+    search: (cls = 'w-3.5 h-3.5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>`,
+    check: (cls = 'w-3.5 h-3.5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>`,
+    sun: (cls = 'w-4 h-4') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`,
+    moon: (cls = 'w-4 h-4') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`
+};
+</script>
+<style>
+/* ==========================================================================
+   CENTRALIZED TOKEN DESIGN SYSTEM & TYPOGRAPHY (Obsidian Editorial Dark/Light)
+   ========================================================================== */
+:root {
+  --app-bg: #0a0b0e;
+  --app-surface: #12141a;
+  --app-surface-2: #191c24;
+  --app-border: rgba(255, 255, 255, 0.08);
+  --app-text: #f3f4f6;
+  --app-text-secondary: #9ca3af;
+  --app-text-muted: #6b7280;
+  --app-accent: #e11d48;
+  --app-accent-hover: #be123c;
+  --app-accent-glow: rgba(225, 29, 72, 0.14);
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Space Grotesk', 'DM Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body.light-mode, .light-mode {
+  --app-bg: #f4f5f7;
+  --app-surface: #ffffff;
+  --app-surface-2: #f8fafc;
+  --app-border: rgba(15, 23, 42, 0.09);
+  --app-text: #0f172a;
+  --app-text-secondary: #475569;
+  --app-text-muted: #64748b;
+  --app-accent: #e11d48;
+  --app-accent-hover: #be123c;
+  --app-accent-glow: rgba(225, 29, 72, 0.08);
+}
+
+/* Crisp Global Typography & Rendering */
+html {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+body {
+    font-family: var(--font-body) !important;
+    background-color: var(--app-bg) !important;
+    color: var(--app-text) !important;
+    letter-spacing: -0.008em;
+    line-height: 1.6;
+    transition: background-color 0.25s, color 0.25s;
+}
+h1, h2, h3, .logo-brand-font {
+    font-family: var(--font-display) !important;
+    letter-spacing: -0.022em;
+}
+h4, .card-title-neo {
+    font-family: var(--font-body) !important;
+    letter-spacing: -0.015em;
+}
+code, pre, .font-mono {
+    font-family: var(--font-mono) !important;
+}
+#desc-box, .prose, article p {
+    font-size: 13.5px !important;
+    line-height: 1.72 !important;
+    letter-spacing: -0.004em;
+}
+header input[type="text"] {
+    font-size: 16px !important;
+}
+
+/* Direct token mappings for Tailwind class configurations */
+.bg-\[\#09090b\], .bg-zinc-950, .bg-\[\#09090b\]\/98, .bg-zinc-950\/80 { background-color: var(--app-bg) !important; }
+.bg-\[\#121214\], .bg-[#121214], .bg-[#121214]\/60, .bg-[#121214]\/80 { background-color: var(--app-surface) !important; }
+.bg-\[\#18181b\], .bg-[#18181b] { background-color: var(--app-surface-2) !important; }
+.bg-white\/5, .bg-white\/10 { background-color: var(--app-border) !important; }
+.border-white\/5, .border-white\/10, .border-zinc-800 { border-color: var(--app-border) !important; }
+.text-zinc-100, .text-zinc-200, .text-white, .text-zinc-50 { color: var(--app-text) !important; }
+.text-zinc-400, .text-zinc-300 { color: var(--app-text-secondary) !important; }
+.text-zinc-500, .text-zinc-600, .text-appmuted { color: var(--app-text-muted) !important; }
+
+/* Modal & layout structures */
+.modal, .modal-full-page-container {
+    background-color: var(--app-bg) !important;
+}
+header {
+    background-color: rgba(9, 9, 11, 0.92);
+    border-bottom: 1px solid var(--app-border) !important;
+}
+.light-mode header {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* App Store Search Expansion Styles */
+@media (max-width: 767px) {
+    header.search-active .logo-container {
+        display: none !important;
+    }
+    header.search-active .right-container {
+        display: none !important;
+    }
+    header.search-active #hdr-search-container {
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    header.search-active #search-cancel-btn {
+        display: block !important;
+    }
+}
+
+/* Drawer theme variables */
+#mobile-drawer {
+    background-color: var(--app-bg) !important;
+    border-right: 1px solid var(--app-border) !important;
+}
+#mobile-drawer a, #mobile-drawer button {
+    color: var(--app-text-secondary) !important;
+}
+#mobile-drawer a:hover, #mobile-drawer button:hover {
+    background-color: var(--app-surface) !important;
+    color: var(--app-text) !important;
+}
+#mobile-drawer .border-t {
+    border-color: var(--app-border) !important;
+    background-color: var(--app-surface-2) !important;
+}
+
+/* UI details */
+input, select {
+    background-color: var(--app-surface) !important;
+    color: var(--app-text) !important;
+    border-color: var(--app-border) !important;
+}
+.game-card-neo {
+    background-color: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+}
+.game-card-neo:hover {
+    border-color: rgba(239, 68, 68, 0.5) !important;
+    box-shadow: 0 10px 25px -5px var(--app-accent-glow), 0 0 10px rgba(239, 68, 68, 0.03) !important;
+}
+.btn-tab-pill {
+    background-color: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+    color: var(--app-text-secondary) !important;
+}
+.btn-tab-pill.active {
+    background-color: var(--app-accent) !important;
+    color: #fff !important;
+    border-color: var(--app-accent) !important;
+}
+/* Crisp Top Menu Bar & Drawer Navigation Buttons (Dark & Light Mode Safe) */
+.nav-menu-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    color: var(--app-text-secondary) !important;
+    background: transparent;
+    cursor: pointer;
+    text-decoration: none !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    white-space: nowrap;
+}
+.nav-menu-btn:hover {
+    color: var(--app-text) !important;
+    background: var(--app-surface-2);
+    border-color: var(--app-border);
+}
+.nav-menu-btn.active {
+    color: #ffffff !important;
+    background: var(--app-surface-2) !important;
+    border-color: rgba(225, 29, 72, 0.45) !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+}
+.light-mode .nav-menu-btn.active {
+    color: #0f172a !important;
+    background: #f1f5f9 !important;
+    border-color: rgba(225, 29, 72, 0.4) !important;
+}
+.drw-menu-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--app-text-secondary) !important;
+    background: transparent;
+    border: 1px solid transparent;
+    text-align: left;
+    text-decoration: none !important;
+    transition: all 0.18s ease;
+}
+.drw-menu-btn:hover {
+    background: var(--app-surface) !important;
+    color: var(--app-text) !important;
+}
+.drw-menu-btn.active {
+    background: rgba(239, 68, 68, 0.12) !important;
+    border-color: rgba(239, 68, 68, 0.3) !important;
+    color: #ef4444 !important;
+}
+.dl-section, .faq, .sb-box {
+    background-color: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+}
+.dl-feat {
+    background-color: var(--app-surface-2) !important;
+    border-color: var(--app-border) !important;
+    color: var(--app-text-secondary) !important;
+}
+.light-mode-hide { display: block !important; }
+.light-mode-show { display: none !important; }
+.light-mode .light-mode-hide { display: none !important; }
+.light-mode .light-mode-show { display: block !important; }
+</style>
+
+<header style="position:fixed;top:0;left:0;right:0;z-index:150;background:rgba(10,11,14,0.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--app-border);">
+  <div class="max-w-8xl mx-auto px-3 sm:px-6 h-14 sm:h-[62px] flex items-center justify-between gap-2 sm:gap-4">
+    
+    <!-- Left Side: Hamburger + Brand Mark -->
+    <div class="flex items-center gap-2.5 shrink-0 logo-container">
+      <button onclick="window.openMobileDrawer()" aria-label="Open menu" class="md:hidden w-9 h-9 rounded-lg bg-appsurface border border-appborder flex items-center justify-center text-appsecondary hover:text-apptext transition cursor-pointer shrink-0">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <a href="/" style="text-decoration:none;display:flex;align-items:center;flex-shrink:0" class="group gap-2.5">
+        <div class="w-9 h-9 flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105">
+          <img src="/logo_shield.png?v=3" class="w-full h-full object-contain drop-shadow-[0_2px_6px_rgba(244,63,94,0.25)]" alt="ModKy">
+        </div>
+        <div class="flex flex-col leading-none">
+          <span class="logo-brand-font text-[17px] sm:text-xl font-bold tracking-tight text-apptext">MOD<span class="text-rose-500">KY</span></span>
+          <span class="hidden sm:block text-[10px] text-appmuted font-medium tracking-wide mt-0.5">Android APK &amp; iOS IPA Archive</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Center: Desktop Navigation Links -->
+    <nav class="hidden md:flex items-center gap-1" aria-label="Main Navigation">
+      <button type="button" onclick="window.navMenuGo('home')" id="hdr-tab-home" class="nav-menu-btn focus:outline-none">Home</button>
+      <button type="button" onclick="window.navMenuGo('games')" id="hdr-tab-games" class="nav-menu-btn focus:outline-none">Games</button>
+      <button type="button" onclick="window.navMenuGo('apps')" id="hdr-tab-apps" class="nav-menu-btn focus:outline-none">Apps Library</button>
+      <button type="button" onclick="window.navMenuGo('categories')" id="hdr-tab-categories" class="nav-menu-btn focus:outline-none">Categories</button>
+      <a href="/blog" id="hdr-tab-blog" class="nav-menu-btn active focus:outline-none">Guides</a>
+    </nav>
+
+    <!-- Right Side: Quick Search Shortcut + Language Selector + Theme Toggle -->
+    <div class="flex items-center gap-1.5 sm:gap-2 shrink-0 right-container">
+      <button type="button" id="hdr-search-btn" onclick="window.triggerHeaderSearchBtn()" aria-label="Search games" title="Search catalog (/)"
+        class="h-8 px-2.5 rounded-lg bg-appsurface hover:bg-appsurface2 border border-appborder transition-colors flex items-center justify-center gap-2 text-appsecondary hover:text-apptext focus:outline-none cursor-pointer">
+        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-5.2-5.2m1.7-4.3a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"/>
+        </svg>
+        <kbd class="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono text-appmuted bg-appbg border border-appborder rounded">/</kbd>
+      </button>
+
+      <!-- Language Selector Dropdown -->
+      <div class="relative inline-block text-left" id="lang-dropdown-wrapper" style="z-index: 55;">
+        <button onclick="window.toggleLangDropdown()" class="h-8 flex items-center gap-1.5 px-2.5 rounded-lg bg-appsurface border border-appborder hover:bg-appsurface2 transition text-xs font-medium text-appsecondary hover:text-apptext focus:outline-none cursor-pointer">
+          <span id="active-lang-flag" class="text-xs leading-none">US</span>
+          <span id="active-lang-name" class="hidden lg:inline">English</span>
+          <svg class="w-3 h-3 text-appmuted transition-transform duration-200 hidden sm:inline-block" id="lang-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div id="lang-dropdown" class="hidden absolute right-0 mt-2 w-40 rounded-xl bg-appsurface border border-appborder shadow-2xl p-1.5 z-50 max-h-60 overflow-y-auto" style="scrollbar-width: thin;">
+        </div>
+      </div>
+
+      <!-- Theme Toggle Button -->
+      <button onclick="window.toggleTheme()" id="theme-toggle-btn" class="w-8 h-8 rounded-lg bg-appsurface border border-appborder hover:bg-appsurface2 transition flex items-center justify-center text-appsecondary hover:text-apptext focus:outline-none cursor-pointer" title="Toggle Light/Dark Theme">
+        <svg id="theme-icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+        <svg id="theme-icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+<div class="h-14 sm:h-[62px]"></div>
+
+<!-- Integrated Subheader Search Bar -->
+<div id="subhdr-search-bar" class="w-full border-b border-appborder bg-appbg/90 relative z-[135]">
+  <div class="max-w-8xl mx-auto px-3 sm:px-6 py-2.5">
+    <div id="hdr-search-container" class="relative w-full">
+      <div class="relative flex items-center w-full">
+        <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-appmuted pointer-events-none"
+             fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-5.2-5.2m1.7-4.3a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"/>
+        </svg>
+        <input id="blog-search" oninput="if(typeof filterArts==='function'){filterArts(this.value);}" type="text" autocomplete="off"
+          placeholder="Search MOD APK &amp; iOS IPA guides, tutorials, installation tips..."
+          style="font-size:16px !important;"
+          class="w-full bg-appsurface border border-appborder rounded-xl py-2 pl-10 pr-20 text-sm font-normal text-apptext placeholder-zinc-500 focus:outline-none focus:border-rose-500/50 transition-colors">
+        <button type="button" id="search-cancel-btn" class="hidden absolute right-14 top-1/2 -translate-y-1/2 w-6 h-6 rounded-md bg-white/5 hover:bg-white/10 text-appsecondary hover:text-apptext flex items-center justify-center transition focus:outline-none cursor-pointer" aria-label="Clear search">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+        <button type="button" onclick="window.submitSubheaderSearch()" class="absolute right-1.5 top-1/2 -translate-y-1/2 bg-appsurface2 hover:bg-rose-600 border border-appborder hover:border-rose-500 text-apptext hover:text-white font-semibold text-xs px-3 py-1.5 rounded-lg transition-colors focus:outline-none cursor-pointer">
+          Go
+        </button>
+      </div>
+
+      <!-- Instant Suggestions Dropdown -->
+      <div id="search-suggestions-dropdown" class="absolute top-full left-0 right-0 mt-1.5 bg-appsurface border border-appborder rounded-xl shadow-2xl p-2 hidden max-h-80 overflow-y-auto z-[145]" style="scrollbar-width: thin;">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const searchInp = document.getElementById('search-input') || document.getElementById('blog-search');
+    const searchContainer = document.getElementById('hdr-search-container');
+    const subhdrBar = document.getElementById('subhdr-search-bar');
+    const cancelBtn = document.getElementById('search-cancel-btn');
+    const hdrSearchBtn = document.getElementById('hdr-search-btn');
+
+    window.triggerHeaderSearchBtn = () => {
+        // Close open modals if on main app so user sees the full-width search bar & live results
+        const dm = document.getElementById('detail-modal');
+        if (dm && dm.classList.contains('open') && typeof window.closeModal === 'function') {
+            window.closeModal('detail-modal');
+        }
+        const pm = document.getElementById('pages-modal');
+        if (pm && pm.classList.contains('open') && typeof window.closePageModal === 'function') {
+            window.closePageModal();
+        }
+        if (subhdrBar) {
+            const rect = subhdrBar.getBoundingClientRect();
+            if (rect.top < 50 || rect.bottom < 0) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+        if (searchInp) {
+            setTimeout(() => {
+                searchInp.focus({ preventScroll: true });
+                showSuggestions(searchInp.value);
+            }, 60);
+        }
+    };
+
+    window.submitSubheaderSearch = () => {
+        if (!searchInp) return;
+        const term = searchInp.value.trim();
+        if (!term) {
+            searchInp.focus();
+            return;
+        }
+        window.location.href = '/blog?search=' + encodeURIComponent(term);
+    };
+
+    // Press '/' anywhere outside inputs to focus search bar quickly
+    document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) {
+            e.preventDefault();
+            window.triggerHeaderSearchBtn();
+        }
+    });
+
+    if (searchInp) {
+        const syncClearBtn = () => {
+            if (!cancelBtn) return;
+            if (searchInp.value.trim().length > 0) {
+                cancelBtn.classList.remove('hidden');
+            } else {
+                cancelBtn.classList.add('hidden');
+            }
+        };
+
+        searchInp.addEventListener('focus', () => {
+            syncClearBtn();
+            showSuggestions(searchInp.value);
+        });
+
+        searchInp.addEventListener('input', () => {
+            syncClearBtn();
+            showSuggestions(searchInp.value);
+        });
+
+        searchInp.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                window.submitSubheaderSearch();
+            } else if (e.key === 'Escape') {
+                hideSuggestions();
+                searchInp.blur();
+            }
+        });
+
+        if (cancelBtn) {
+            cancelBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                searchInp.value = '';
+                syncClearBtn();
+                hideSuggestions();
+                if (typeof window.handleSearch === 'function') {
+                    window.handleSearch('');
+                }
+                searchInp.focus();
+            });
+        }
+    }
+
+    // Close suggestions when clicking outside search bar & header search button
+    document.addEventListener('click', (e) => {
+        if (
+            searchContainer &&
+            !searchContainer.contains(e.target) &&
+            (!hdrSearchBtn || !hdrSearchBtn.contains(e.target))
+        ) {
+            hideSuggestions();
+        }
+    });
+
+    window.fillHeaderSearch = (term) => {
+        if (searchInp) {
+            searchInp.value = term;
+            if (cancelBtn) cancelBtn.classList.toggle('hidden', !term.trim());
+            window.saveRecentSearch(term);
+            hideSuggestions();
+            if (typeof window.handleSearch === 'function') {
+                window.handleSearch(term);
+            }
+        }
+    };
+
+    window.saveRecentSearch = (term) => {
+        term = (term || '').trim();
+        if (!term) return;
+        let recents = [];
+        try {
+            const stored = localStorage.getItem('wl_recent_searches');
+            if (stored) recents = JSON.parse(stored);
+        } catch(e) {}
+        recents = recents.filter(t => t.toLowerCase() !== term.toLowerCase());
+        recents.unshift(term);
+        if (recents.length > 5) recents.pop();
+        try {
+            localStorage.setItem('wl_recent_searches', JSON.stringify(recents));
+        } catch(e) {}
+    };
+
+    window.deleteRecentSearch = (term) => {
+        let recents = [];
+        try {
+            const stored = localStorage.getItem('wl_recent_searches');
+            if (stored) recents = JSON.parse(stored);
+        } catch(e) {}
+        recents = recents.filter(t => t !== term);
+        try {
+            localStorage.setItem('wl_recent_searches', JSON.stringify(recents));
+        } catch(e) {}
+        renderRecentAndTrending();
+    };
+
+    window.clearRecentSearches = () => {
+        try {
+            localStorage.removeItem('wl_recent_searches');
+        } catch(e) {}
+        renderRecentAndTrending();
+    };
+
+    function renderRecentAndTrending() {
+        const dropdown = document.getElementById('search-suggestions-dropdown');
+        if (!dropdown) return;
+        
+        let recentHtml = '';
+        let recents = [];
+        try {
+            const stored = localStorage.getItem('wl_recent_searches');
+            if (stored) recents = JSON.parse(stored);
+        } catch(e) {}
+        
+        if (recents && recents.length > 0) {
+            const items = recents.map(term => `
+                <div class="flex items-center justify-between py-1.5 px-2 hover:bg-white/5 rounded-lg cursor-pointer">
+                    <span onclick="window.fillHeaderSearch('${term.replace(/'/g, "\\'")}')" class="text-appsecondary hover:text-apptext text-xs font-semibold flex items-center gap-2 flex-grow">${window.WL_ICONS.clock('w-3.5 h-3.5 text-appmuted')}<span>${term}</span></span>
+                    <button onclick="event.stopPropagation(); window.deleteRecentSearch('${term.replace(/'/g, "\\'")}')" class="text-appmuted hover:text-rose-500 p-1 focus:outline-none" aria-label="Remove"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+                </div>
+            `).join('');
+            recentHtml = `
+                <div class="mb-4">
+                    <div class="flex justify-between items-center mb-2 px-2">
+                        <span class="text-[10px] text-appmuted font-semibold uppercase tracking-wider">Recent Searches</span>
+                        <button onclick="event.stopPropagation(); window.clearRecentSearches()" class="text-[10px] text-rose-500 hover:text-rose-400 font-semibold focus:outline-none">Clear All</button>
+                    </div>
+                    <div class="space-y-1">${items}</div>
+                </div>
+            `;
+        }
+        
+        const trendings = ["Brawl Stars", "Roblox", "Subway Surfers", "Clash of Clans", "Minecraft"];
+        const trendingItems = trendings.map(term => `
+            <button onclick="window.fillHeaderSearch('${term.replace(/'/g, "\\'")}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-appsurface2 border border-appborder hover:border-rose-500/40 rounded-lg text-xs font-medium text-appsecondary hover:text-apptext transition focus:outline-none cursor-pointer">
+                ${window.WL_ICONS.trending('w-3 h-3 text-rose-500')}<span>${term}</span>
+            </button>
+        `).join('');
+        
+        const trendingHtml = `
+            <div>
+                <p class="text-[10px] text-zinc-500 font-extrabold uppercase tracking-widest mb-2 px-2">Trending Searches</p>
+                <div class="flex flex-wrap gap-2 p-1">${trendingItems}</div>
+            </div>
+        `;
+        
+        dropdown.innerHTML = `
+            <div class="p-2 text-left">
+                ${recentHtml}
+                ${trendingHtml}
+            </div>
+        `;
+        dropdown.classList.remove('hidden');
+    }
+
+    function showSuggestions(query) {
+        const q = (query || '').toLowerCase().trim();
+        const dropdown = document.getElementById('search-suggestions-dropdown');
+        if (!dropdown) return;
+        
+        if (q.length === 0) {
+            renderRecentAndTrending();
+            return;
+        }
+
+        // On main app page, live search results already render directly below the subheader bar (#screen-search),
+        // so hide the floating dropdown while typing to avoid showing two stacked search lists.
+        if (document.getElementById('screen-search')) {
+            dropdown.classList.add('hidden');
+            return;
+        }
+        
+        if (!window.allGames || window.allGames.length === 0) {
+            return;
+        }
+        
+        const matches = (typeof window.wlMatchGames === 'function'
+            ? window.wlMatchGames(query, window.allGames)
+            : window.allGames.filter(g => (g.shortName || '').toLowerCase().includes(q))
+        ).slice(0, 6);
+        
+        if (matches.length === 0) {
+            dropdown.innerHTML = '<div class="p-3 text-zinc-500 text-xs text-center font-bold">No suggestions found</div>';
+            dropdown.classList.remove('hidden');
+            return;
+        }
+        
+        const escQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const regex = new RegExp(`(${escQ})`, 'gi');
+        dropdown.innerHTML = matches.map(g => {
+            const title = g.shortName || g.fullName || '';
+            const highlightedTitle = title.replace(regex, '<span class="text-red-500 font-extrabold">$1</span>');
+            const verClean = String(g.version || '1.0').replace(/^v/i, '');
+            return `
+            <div onclick="window.saveRecentSearch('${title.replace(/'/g, "\\'")}'); document.getElementById('search-suggestions-dropdown').classList.add('hidden'); window.goToGame('${g.id}', '${g.slug}');" class="p-2 rounded-xl hover:bg-white/5 cursor-pointer transition-colors duration-200 text-left flex items-center gap-2.5">
+                <img src="${g.icon || ''}" class="w-8 h-8 rounded-lg object-cover shrink-0 border border-white/10" alt="" loading="lazy" onerror="this.style.display='none'">
+                <div class="min-w-0 flex-1">
+                    <div class="text-white text-xs font-bold truncate leading-tight">${highlightedTitle}</div>
+                    <div class="text-[9.5px] text-zinc-500 font-bold uppercase truncate">${g.category || 'Game'} • v${verClean}</div>
+                </div>
+                <span class="text-[9px] font-black text-red-400 bg-red-500/10 px-2 py-0.5 rounded-full shrink-0">GET</span>
+            </div>
+            `;
+        }).join('');
+        
+        dropdown.classList.remove('hidden');
+    }
+
+    function hideSuggestions() {
+        const dropdown = document.getElementById('search-suggestions-dropdown');
+        if (dropdown) dropdown.classList.add('hidden');
+    }
+});
+</script>
+
+<!-- Google Translate Widget (Hidden) -->
+<div id="google_translate_element" style="display:none"></div>
+<style>
+/* Hide Google Translate top bar and elements */
+.skiptranslate, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame {
+  display: none !important;
+}
+body {
+  top: 0 !important;
+}
+.goog-te-banner-frame {
+  display: none !important;
+}
+.goog-te-gadget {
+  display: none !important;
+}
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+#lang-dropdown::-webkit-scrollbar {
+  width: 4px;
+}
+#lang-dropdown::-webkit-scrollbar-track {
+  background: transparent;
+}
+#lang-dropdown::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 99px;
+}
+</style>
+<script type="text/javascript">
+var _gtLoaded = false;
+function googleTranslateElementInit() {
+    if (typeof google === 'undefined' || !google.translate) return;
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+function ensureGoogleTranslate() {
+    if (_gtLoaded) return;
+    _gtLoaded = true;
+    var s = document.createElement('script');
+    s.type = 'text/javascript';
+    s.async = true;
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    document.head.appendChild(s);
+}
+</script>
+
+<script>
+(function() {
+    const LANGS = {
+        'en': { name: 'English', flag: 'EN' },
+        'es': { name: 'Español', flag: 'ES' },
+        'fr': { name: 'Français', flag: 'FR' },
+        'de': { name: 'Deutsch', flag: 'DE' },
+        'pt': { name: 'Português', flag: 'PT' },
+        'ar': { name: 'العربية', flag: 'AR' },
+        'zh-CN': { name: '中文', flag: 'ZH' },
+        'ja': { name: '日本語', flag: 'JA' },
+        'ko': { name: '한국어', flag: 'KO' },
+        'ru': { name: 'Русский', flag: 'RU' },
+        'it': { name: 'Italiano', flag: 'IT' }
+    };
+
+    window.toggleLangDropdown = () => {
+        const dropdown = document.getElementById('lang-dropdown');
+        const arrow = document.getElementById('lang-arrow');
+        if (dropdown) {
+            const isHidden = dropdown.classList.toggle('hidden');
+            if (arrow) arrow.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+        }
+    };
+
+    window.setLanguage = (lang) => {
+        localStorage.setItem('wl_lang', lang);
+        applyLanguage(lang);
+        const dropdown = document.getElementById('lang-dropdown');
+        const arrow = document.getElementById('lang-arrow');
+        if (dropdown) dropdown.classList.add('hidden');
+        if (arrow) arrow.style.transform = 'rotate(0deg)';
+        
+        // Sync drawer select
+        const drawerSelect = document.getElementById('drawer-lang-select');
+        if (drawerSelect) drawerSelect.value = lang;
+    };
+
+    function applyLanguage(lang, tries = 0) {
+        const select = document.querySelector('.goog-te-combo');
+        if (lang === 'en' && !select) {
+            updateLanguageUI('en');
+            return;
+        }
+        ensureGoogleTranslate();
+        if (select) {
+            select.value = lang;
+            select.dispatchEvent(new Event('change'));
+            updateLanguageUI(lang);
+        } else if (tries < 30) {
+            setTimeout(() => applyLanguage(lang, tries + 1), 150);
+        } else {
+            updateLanguageUI(lang);
+        }
+    }
+
+    function updateLanguageUI(lang) {
+        const activeFlag = document.getElementById('active-lang-flag');
+        const activeName = document.getElementById('active-lang-name');
+        const drawerFlag = document.getElementById('drawer-lang-flag');
+        const drawerName = document.getElementById('drawer-lang-name');
+        
+        if (LANGS[lang]) {
+            if (activeFlag) activeFlag.textContent = LANGS[lang].flag;
+            if (activeName) activeName.textContent = LANGS[lang].name;
+            if (drawerFlag) drawerFlag.textContent = LANGS[lang].flag;
+            if (drawerName) drawerName.textContent = LANGS[lang].name;
+        }
+    }
+
+    // Populate Language dropdown list
+    document.addEventListener('DOMContentLoaded', () => {
+        const langMenu = document.getElementById('lang-dropdown');
+        if (langMenu) {
+            langMenu.innerHTML = Object.entries(LANGS).map(([code, info]) => {
+                return `<button onclick="window.setLanguage('${code}')" class="flex items-center gap-2.5 w-full text-left px-3 py-2 rounded-lg text-appsecondary hover:text-apptext hover:bg-appsurface2 transition text-xs font-semibold focus:outline-none cursor-pointer">
+                    <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-appbg border border-appborder text-appmuted">${info.flag}</span>
+                    <span>${info.name}</span>
+                </button>`;
+            }).join('');
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            const dropdown = document.getElementById('lang-dropdown');
+            const wrapper = document.getElementById('lang-dropdown-wrapper');
+            const arrow = document.getElementById('lang-arrow');
+            if (dropdown && wrapper && !wrapper.contains(e.target)) {
+                dropdown.classList.add('hidden');
+                if (arrow) arrow.style.transform = 'rotate(0deg)';
+            }
+        });
+
+        // Initialize language (default English; never auto-translate on navigator.language)
+        const savedLang = localStorage.getItem('wl_lang') || 'en';
+        if (savedLang && savedLang !== 'en') {
+            applyLanguage(savedLang);
+        } else {
+            updateLanguageUI('en');
+        }
+        
+        const drawerSelect = document.getElementById('drawer-lang-select');
+        if (drawerSelect) drawerSelect.value = savedLang;
+    });
+})();
+</script>
+
+<!-- Mobile Navigation Drawer -->
+<div id="drawer-overlay" onclick="window.closeMobileDrawer()" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[240] hidden opacity-0 transition-opacity duration-300"></div>
+
+<div id="mobile-drawer" class="fixed top-0 bottom-0 left-0 w-[280px] max-w-[80vw] bg-[#09090b]/98 backdrop-blur-xl border-r border-white/5 z-[250] transform -translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col">
+  <!-- Drawer Header -->
+  <div class="p-5 border-b border-white/5 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <div class="w-8 h-8 flex items-center justify-center shrink-0">
+        <img src="/logo_shield.png?v=3" class="w-full h-full object-contain drop-shadow-[0_2px_6px_rgba(244,63,94,0.25)]" alt="ModKy">
+      </div>
+      <span class="text-sm font-black tracking-tight text-white uppercase">MOD<span class="text-red-500">KY</span></span>
+    </div>
+    <button onclick="window.closeMobileDrawer()" class="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-400 hover:text-white transition">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Drawer Body Links -->
+  <div class="flex-1 py-4 px-3 space-y-1.5 overflow-y-auto text-left">
+    <button type="button" id="drw-tab-home" onclick="window.navMenuGo('home')" class="drw-menu-btn focus:outline-none">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      <span>Home</span>
+    </button>
+    <button type="button" id="drw-tab-games" onclick="window.navMenuGo('games')" class="drw-menu-btn focus:outline-none">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      <span>Games Library</span>
+    </button>
+    <button type="button" id="drw-tab-apps" onclick="window.navMenuGo('apps')" class="drw-menu-btn focus:outline-none">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+      <span>Apps Library</span>
+    </button>
+    <button type="button" id="drw-tab-categories" onclick="window.navMenuGo('categories')" class="drw-menu-btn focus:outline-none">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+      <span>Categories</span>
+    </button>
+    <a href="/blog" id="drw-tab-blog" onclick="window.closeMobileDrawer()" class="drw-menu-btn active">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2"/></svg>
+      <span>Blog &amp; Guides</span>
+    </a>
+    <button type="button" onclick="window.closeMobileDrawer(); window.triggerHeaderSearchBtn();" class="drw-menu-btn focus:outline-none">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.2-5.2m1.7-4.3a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"/></svg>
+      <span>Search Mods</span>
+    </button>
+    
+    <div class="w-full h-px bg-white/5 my-3"></div>
+    
+    <!-- Support & Legal inside Drawer (Works on BOTH Home and /blog!) -->
+    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest px-4 mb-1.5">Help &amp; Legal</p>
+    <a href="/how-it-works" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('how-it-works')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      How It Works
+    </a>
+    <a href="/faq" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('faq')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      FAQ
+    </a>
+    <a href="/report" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('report')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      Report Issue / Request Mod
+    </a>
+    <a href="/terms" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('terms')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      Terms of Service
+    </a>
+    <a href="/privacy" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('privacy')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      Privacy Policy
+    </a>
+    <a href="/dmca" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('dmca')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      DMCA Disclaimer
+    </a>
+    <a href="/contact" onclick="event.preventDefault(); window.closeMobileDrawer(); window.openPage('contact')" class="flex items-center px-4 py-2 rounded-xl hover:bg-white/5 text-zinc-400 hover:text-white transition text-xs font-semibold" style="text-decoration:none">
+      Contact Us
+    </a>
+  </div>
+  
+  <!-- Drawer Footer with Theme Toggle -->
+  <div class="p-3.5 border-t border-white/5 bg-[#0d0d10] flex items-center justify-between text-xs">
+    <button type="button" onclick="window.toggleTheme()" class="flex items-center gap-2 px-3 py-2 rounded-lg bg-appsurface border border-appborder text-appsecondary hover:text-apptext font-semibold text-xs focus:outline-none cursor-pointer">
+      <span id="drawer-theme-icon" class="inline-flex items-center"></span>
+      <span id="drawer-theme-text">Dark Mode</span>
+    </button>
+    <span class="text-[10px] text-appmuted font-medium">&copy; 2026 MODKY</span>
+  </div>
+</div>
+
+<script>
+window.openMobileDrawer = () => {
+  const overlay = document.getElementById('drawer-overlay');
+  const drawer = document.getElementById('mobile-drawer');
+  if (overlay && drawer) {
+    overlay.classList.remove('hidden');
+    overlay.offsetHeight;
+    overlay.style.opacity = '1';
+    drawer.classList.remove('-translate-x-full');
+    document.body.style.overflow = 'hidden';
+  }
+};
+
+window.closeMobileDrawer = () => {
+  const overlay = document.getElementById('drawer-overlay');
+  const drawer = document.getElementById('mobile-drawer');
+  if (overlay && drawer) {
+    overlay.style.opacity = '0';
+    drawer.classList.add('-translate-x-full');
+    const anyModalOpen = document.querySelector('.modal.open');
+    document.body.style.overflow = anyModalOpen ? 'hidden' : 'auto';
+    setTimeout(() => {
+      overlay.classList.add('hidden');
+    }, 300);
+  }
+};
+
+window.toggleTheme = () => {
+  const isLight = document.body.classList.toggle('light-mode');
+  document.documentElement.classList.toggle('light-mode', isLight);
+  localStorage.setItem('wl_theme', isLight ? 'light' : 'dark');
+  updateThemeUI(isLight);
+};
+
+function updateThemeUI(isLight) {
+  const sunIcon = document.getElementById('theme-icon-sun');
+  const moonIcon = document.getElementById('theme-icon-moon');
+  if (sunIcon && moonIcon) {
+    if (isLight) {
+      sunIcon.classList.remove('hidden');
+      moonIcon.classList.add('hidden');
+    } else {
+      sunIcon.classList.add('hidden');
+      moonIcon.classList.remove('hidden');
+    }
+  }
+  const drawerThemeIcon = document.getElementById('drawer-theme-icon');
+  const drawerThemeText = document.getElementById('drawer-theme-text');
+  if (drawerThemeIcon && drawerThemeText) {
+    drawerThemeIcon.innerHTML = isLight ? window.WL_ICONS.sun('w-3.5 h-3.5') : window.WL_ICONS.moon('w-3.5 h-3.5');
+    drawerThemeText.textContent = isLight ? 'Light Mode' : 'Dark Mode';
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const isLight = document.body.classList.contains('light-mode');
+  updateThemeUI(isLight);
+});
+</script>
+
+
+<script>
+// Shared Lite YouTube Embed Activator (Privacy-Enhanced youtube-nocookie.com)
+window.wlPlayYt = function(el, videoId) {
+    if (!el || !videoId || el.dataset.playing === '1') return;
+    el.dataset.playing = '1';
+    el.innerHTML = '<iframe class="w-full h-full border-0" src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1&rel=0&modestbranding=1" title="YouTube video tutorial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+};
+
+window.wlSwitchLabVideo = function(btn, slotId, videoId, titleText, metaText, ytUrl) {
+    const card = document.getElementById(slotId);
+    if (!card) return;
+    card.querySelectorAll('.vid-tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const stage = card.querySelector('.lab-stage');
+    if (stage) {
+        stage.dataset.playing = '0';
+        stage.setAttribute('onclick', "wlPlayYt(this, '" + videoId + "')");
+        stage.innerHTML = `
+            <img src="https://i.ytimg.com/vi/${videoId}/hqdefault.jpg" alt="${titleText}" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.015] transition duration-300">
+            <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,11,14,0.14) 0%,rgba(10,11,14,0.78) 100%)"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+                <span class="w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center bg-[#e11d48] text-white shadow-[0_10px_28px_rgba(225,29,72,0.5)] group-hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </span>
+            </div>
+            <div class="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between gap-2 pointer-events-none">
+                <div class="text-white font-bold text-xs sm:text-sm leading-snug line-clamp-1">${titleText}</div>
+                <span class="shrink-0 px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-black/80 text-zinc-200 border border-white/10">${metaText}</span>
+            </div>`;
+    }
+    const extLink = card.querySelector('.lab-yt-ext');
+    if (extLink && ytUrl) extLink.href = ytUrl;
+};
+</script>
+
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+  <nav class="flex flex-wrap items-center gap-2 text-xs text-muted mb-6 pb-4 border-b border-app font-mono">
+    <a href="/" class="hover:text-[#e11d48] transition">ModKy</a><span>/</span>
+    <a href="/blog" class="hover:text-[#e11d48] transition">Editorial</a><span>/</span>
+    <span class="text-secondary truncate max-w-[220px] sm:max-w-md">How to Sideload &amp; Install .IPA Files on iPhone and iPad Without Jailbreak (2026 Guide)</span>
+  </nav>
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+    <article class="lg:col-span-8 bg-surface border border-app rounded-2xl p-5 sm:p-9">
+      <header class="mb-7">
+        <div class="flex flex-wrap items-center gap-2 mb-3.5">
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-[10px] font-mono font-bold uppercase tracking-wider bg-[#e11d48]/10 text-[#e11d48] border border-[#e11d48]/25">iOS IPA Guides</span>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-app bg-surface-2 text-primary"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.17-.54 2.84-1.34z"/></svg>iOS .IPA</span>
+        </div>
+        <h1 class="text-2xl sm:text-[34px] font-bold text-primary tracking-tight leading-[1.18] mb-4">How to Sideload &amp; Install .IPA Files on iPhone and iPad Without Jailbreak (2026 Guide)</h1>
+        <p class="text-sm sm:text-[15px] text-secondary leading-relaxed mb-5">Step-by-step technical walkthrough and video tutorial for signing and installing .IPA games on iOS 16, iOS 17, and iOS 18+ using Sideloadly, AltStore, SideStore, and Feather without jailbreak.</p>
+        <div class="text-[11px] font-mono text-muted pt-4 border-t border-app">By Jack Harris · Updated 2026-11-28</div>
+      </header>
+      <div class="relative rounded-xl overflow-hidden aspect-[16/9] mb-7 border border-app bg-surface-2"><img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" class="w-full h-full object-cover" alt="How to Sideload &amp; Install .IPA Files on iPhone and iPad Without Jailbreak (2026 Guide)"></div>
+      
+      <div class="prose max-w-none"><p class="mb-4 text-secondary leading-relaxed">Installing <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> game packages on an iPhone or iPad no longer requires a jailbreak or unstable browser certificates. Apple permits any standard Apple ID to sign and deploy local <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> binaries onto personal devices through Xcode's provisioning system, and desktop/on-device signers automate that exact handshake in under three minutes.</p>
+<p class="mb-4 text-secondary leading-relaxed">Below is the complete setup workflow for <strong class="text-primary font-semibold">Sideloadly</strong>, <strong class="text-primary font-semibold">AltStore</strong>, <strong class="text-primary font-semibold">SideStore</strong>, and certificate signers (<strong class="text-primary font-semibold">Feather</strong> / <strong class="text-primary font-semibold">ESign</strong>), along with video walkthroughs and fixes for the most common iOS signing prompts.</p>
+
+        <div class="wl-video-card my-7 rounded-2xl overflow-hidden border border-app bg-surface-2">
+            <div class="relative aspect-video bg-black cursor-pointer group" onclick="wlPlayYt(this, 'vqTsavQc3lQ')">
+                <img src="https://i.ytimg.com/vi/vqTsavQc3lQ/hqdefault.jpg" alt="Sideload .IPA Files with Sideloadly (USB &amp; Wireless Guide)" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.015] transition duration-300">
+                <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,11,14,0.18) 0%,rgba(10,11,14,0.72) 100%)"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-16 h-16 rounded-full flex items-center justify-center bg-[#e11d48] text-white shadow-[0_10px_30px_rgba(225,29,72,0.5)] group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                    </span>
+                </div>
+                <div class="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between gap-3 pointer-events-none">
+                    <div class="min-w-0">
+                        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[10px] font-mono font-semibold uppercase tracking-wider bg-black/75 text-white border border-white/15 mb-1">Video Tutorial</span>
+                        <div class="text-white font-bold text-xs sm:text-sm leading-snug truncate">Sideload .IPA Files with Sideloadly (USB &amp; Wireless Guide)</div>
+                    </div>
+                    <span class="shrink-0 px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold bg-black/80 text-zinc-200 border border-white/10">4:26 · Techjunkie Aman</span>
+                </div>
+            </div>
+            <div class="px-4 py-2.5 flex items-center justify-between gap-2 border-t border-app text-[11px] text-secondary">
+                <span>Click player to watch inline without leaving the guide</span>
+                <a href="https://www.youtube.com/watch?v=vqTsavQc3lQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold hover:text-[#e11d48] transition shrink-0">
+                    Open on YouTube
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+            </div>
+        </div>
+<h2 id="choosing-the-right-ios-signer-for-your-setup" class="text-lg sm:text-2xl font-bold text-primary mt-9 mb-3.5 pb-2.5 border-b border-app">Choosing the Right iOS Signer for Your Setup</h2>
+<p class="mb-4 text-secondary leading-relaxed">Each sideloading tool handles Apple's provisioning rules differently. Pick the method that matches whether you have one-time access to a Windows/Mac computer or prefer on-device refreshing:</p>
+<div class="my-6 overflow-x-auto rounded-xl border border-app"><table class="w-full text-left border-collapse text-xs sm:text-[13px]"><thead class="bg-surface-2 border-b border-app"><tr><th class="px-4 py-3 font-mono text-[11px] uppercase tracking-wider text-primary font-semibold">Signer Tool</th><th class="px-4 py-3 font-mono text-[11px] uppercase tracking-wider text-primary font-semibold">Computer Needed?</th><th class="px-4 py-3 font-mono text-[11px] uppercase tracking-wider text-primary font-semibold">Refresh Interval</th><th class="px-4 py-3 font-mono text-[11px] uppercase tracking-wider text-primary font-semibold">App Slot Limit</th><th class="px-4 py-3 font-mono text-[11px] uppercase tracking-wider text-primary font-semibold">Best Use Case</th></tr></thead><tbody class="divide-y divide-[var(--app-border)]"><tr class="bg-surface hover:bg-surface-2 transition-colors"><td class="px-4 py-3 text-secondary leading-relaxed"><strong class="text-primary font-semibold">Sideloadly</strong></td><td class="px-4 py-3 text-secondary leading-relaxed">Yes (initial + Wi-Fi sync)</td><td class="px-4 py-3 text-secondary leading-relaxed">Every 7 days (free Apple ID)</td><td class="px-4 py-3 text-secondary leading-relaxed">Up to 3 active apps</td><td class="px-4 py-3 text-secondary leading-relaxed">Fastest single <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> install for large games like Minecraft or GTA</td></tr><tr class="bg-surface hover:bg-surface-2 transition-colors"><td class="px-4 py-3 text-secondary leading-relaxed"><strong class="text-primary font-semibold">SideStore</strong></td><td class="px-4 py-3 text-secondary leading-relaxed">Once during setup</td><td class="px-4 py-3 text-secondary leading-relaxed">On-device over Wi-Fi (WireGuard)</td><td class="px-4 py-3 text-secondary leading-relaxed">3 active apps (or 10 App IDs)</td><td class="px-4 py-3 text-secondary leading-relaxed">Refreshing apps away from your computer</td></tr><tr class="bg-surface hover:bg-surface-2 transition-colors"><td class="px-4 py-3 text-secondary leading-relaxed"><strong class="text-primary font-semibold">AltStore</strong></td><td class="px-4 py-3 text-secondary leading-relaxed">Same Wi-Fi network</td><td class="px-4 py-3 text-secondary leading-relaxed">Automatic background refresh</td><td class="px-4 py-3 text-secondary leading-relaxed">3 active apps (includes AltStore)</td><td class="px-4 py-3 text-secondary leading-relaxed">Hands-free weekly renewal at home</td></tr><tr class="bg-surface hover:bg-surface-2 transition-colors"><td class="px-4 py-3 text-secondary leading-relaxed"><strong class="text-primary font-semibold">Feather / ESign</strong></td><td class="px-4 py-3 text-secondary leading-relaxed">No (uses <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.p12</code> + <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.mobileprovision</code>)</td><td class="px-4 py-3 text-secondary leading-relaxed">365 days (paid cert)</td><td class="px-4 py-3 text-secondary leading-relaxed">Unlimited</td><td class="px-4 py-3 text-secondary leading-relaxed">Heavy users installing 5+ <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> games simultaneously</td></tr></tbody></table></div>
+<div class="my-6 p-4 sm:p-5 rounded-r-xl bg-surface-2 border border-app border-l-4 border-l-[#e11d48]"><div class="text-[10px] font-mono font-bold uppercase tracking-widest text-[#e11d48] mb-1.5">Key Requirement</div><p class="text-[13px] text-secondary leading-relaxed m-0">On Windows, install the direct <strong class="text-primary font-semibold">Win32 versions of iTunes and iCloud from Apple's website</strong>, not the Microsoft Store versions. Microsoft Store builds sandbox the Apple Mobile Device USB driver that Sideloadly and AltServer need to detect your iPhone.</p></div>
+<h2 id="method-1-installing-ipa-games-via-sideloadly-windows-macos" class="text-lg sm:text-2xl font-bold text-primary mt-9 mb-3.5 pb-2.5 border-b border-app">Method 1: Installing .IPA Games via Sideloadly (Windows &amp; macOS)</h2>
+<p class="mb-4 text-secondary leading-relaxed">Sideloadly is the cleanest option when installing larger <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> archives (300 MB to 1.8 GB) because it streams the signed bundle directly over USB or local Wi-Fi without running out of iOS RAM.</p>
+<ol class="list-decimal pl-5 mb-5 space-y-2.5 text-secondary">
+  <li class="leading-relaxed"><strong class="text-primary font-semibold">Download Your <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.IPA</code> Package:</strong> Save the verified <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> binary from the <a href="/" class="text-[#e11d48] font-semibold hover:underline transition">ModKy iOS Catalog</a> to your computer (or transfer it from your iPhone Files app).</li>
+  <li class="leading-relaxed"><strong class="text-primary font-semibold">Pair Your iPhone Once Over USB:</strong> Plug your iPhone or iPad into your PC or Mac, unlock the screen, tap <strong class="text-primary font-semibold">Trust This Computer</strong>, and enter your device passcode. Open iTunes (Windows) or Finder (macOS) and enable <strong class="text-primary font-semibold">Sync with this iPhone over Wi-Fi</strong> so future refreshes work cord-free.</li>
+  <li class="leading-relaxed"><strong class="text-primary font-semibold">Load the <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.IPA</code> in Sideloadly:</strong> Launch Sideloadly, verify your device appears in the <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">iDevice</code> dropdown, and drag your <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> file onto the IPA icon slot.</li>
+  <li class="leading-relaxed"><strong class="text-primary font-semibold">Sign with an Apple ID:</strong> Enter your Apple ID email (using a secondary Apple ID works fine). Click <strong class="text-primary font-semibold">Start</strong> and enter your password + 6-digit two-factor code if this is your first time signing on that PC.</li>
+  <li class="leading-relaxed"><strong class="text-primary font-semibold">Trust Your Developer Profile on iOS:</strong> Once Sideloadly displays <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Done</code>, open your iPhone and go to <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Settings &gt; General &gt; VPN &amp; Device Management</code>. Under <strong class="text-primary font-semibold">Developer App</strong>, tap your Apple ID email and confirm <strong class="text-primary font-semibold">Trust</strong>.</li>
+  <li class="leading-relaxed"><strong class="text-primary font-semibold">Enable Developer Mode (iOS 16 – iOS 18+):</strong> If iOS prompts that Developer Mode is required, navigate to <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Settings &gt; Privacy &amp; Security &gt; Developer Mode</code>, toggle it <strong class="text-primary font-semibold">On</strong>, restart your device, and tap <strong class="text-primary font-semibold">Turn On</strong> after reboot.</li>
+</ol>
+
+        <div class="my-6 p-4 sm:p-5 bg-surface-2 border border-app rounded-2xl flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+            <div class="flex items-center gap-3.5 min-w-0">
+                <a href="/minecraft" class="shrink-0 block overflow-hidden rounded-xl border border-app bg-surface">
+                    <img src="https://play-lh.googleusercontent.com/tI4StRSPVhpGJH5R013naszLUawOjao1ya8FvyaNO7XY_cJFHFqo1EFaEJv_7zz3rRJ5lEpLiw14ZqQLCOYc=s512-rw" class="w-14 h-14 object-cover" alt="Minecraft" loading="lazy" onerror="this.src='/logo_shield.png'">
+                </a>
+                <div class="min-w-0">
+                    <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-app bg-surface text-primary"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.17-.54 2.84-1.34z"/></svg>iOS .IPA</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-[#3ddc84]/25 bg-[#3ddc84]/10 text-[#3ddc84]"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg>Android .APK</span></div>
+                    <a href="/minecraft" class="text-primary hover:text-[#e11d48] transition font-bold text-sm sm:text-base block truncate">Minecraft</a>
+                    <span class="text-[11px] font-mono text-muted block mt-0.5">Adventure · v1.26.70.26 · 982.6 MB</span>
+                    <div class="flex flex-wrap gap-1.5 mt-2"><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">Unlimited Money</span><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">Unlocked All Levels</span><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">No Ads</span></div>
+                </div>
+            </div>
+            <div class="w-full sm:w-auto shrink-0">
+                <a href="/minecraft" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#e11d48] hover:bg-[#be123c] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Get Package</span>
+                </a>
+            </div>
+        </div>
+<h2 id="method-2-on-device-installation-refreshing-with-altstore-or-sidestore" class="text-lg sm:text-2xl font-bold text-primary mt-9 mb-3.5 pb-2.5 border-b border-app">Method 2: On-Device Installation &amp; Refreshing with AltStore or SideStore</h2>
+<p class="mb-4 text-secondary leading-relaxed">If you prefer browsing and installing <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> files straight from Safari on your iPhone without opening a PC every time, install <strong class="text-primary font-semibold">AltStore</strong> (or its PC-free fork <strong class="text-primary font-semibold">SideStore</strong>) once and sideload directly from the iOS <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Files</code> app.</p>
+
+        <div class="wl-video-card my-7 rounded-2xl overflow-hidden border border-app bg-surface-2">
+            <div class="relative aspect-video bg-black cursor-pointer group" onclick="wlPlayYt(this, 'MY_2WqlzrHE')">
+                <img src="https://i.ytimg.com/vi/MY_2WqlzrHE/hqdefault.jpg" alt="AltStore Complete IPA Install &amp; 7-Day Refresh Walkthrough" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.015] transition duration-300">
+                <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,11,14,0.18) 0%,rgba(10,11,14,0.72) 100%)"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-16 h-16 rounded-full flex items-center justify-center bg-[#e11d48] text-white shadow-[0_10px_30px_rgba(225,29,72,0.5)] group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                    </span>
+                </div>
+                <div class="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between gap-3 pointer-events-none">
+                    <div class="min-w-0">
+                        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[10px] font-mono font-semibold uppercase tracking-wider bg-black/75 text-white border border-white/15 mb-1">Video Tutorial</span>
+                        <div class="text-white font-bold text-xs sm:text-sm leading-snug truncate">AltStore Complete IPA Install &amp; 7-Day Refresh Walkthrough</div>
+                    </div>
+                    <span class="shrink-0 px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold bg-black/80 text-zinc-200 border border-white/10">6:03 · AltStore Setup</span>
+                </div>
+            </div>
+            <div class="px-4 py-2.5 flex items-center justify-between gap-2 border-t border-app text-[11px] text-secondary">
+                <span>Click player to watch inline without leaving the guide</span>
+                <a href="https://www.youtube.com/watch?v=MY_2WqlzrHE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold hover:text-[#e11d48] transition shrink-0">
+                    Open on YouTube
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+            </div>
+        </div>
+<ol class="list-decimal pl-5 mb-5 space-y-2.5 text-secondary">
+  <li class="leading-relaxed">Install <strong class="text-primary font-semibold">AltServer</strong> on your PC/Mac and push AltStore to your iPhone using the system tray menu (<code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Install AltStore &gt; [Your iPhone]</code>).</li>
+  <li class="leading-relaxed">On your iPhone, trust your profile in <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Settings &gt; General &gt; VPN &amp; Device Management</code> and enable <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Developer Mode</code> if prompted.</li>
+  <li class="leading-relaxed">Download any <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> game on your iPhone — every package downloaded from ModKy saves cleanly with a <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">-ModKy.ipa</code> filename into your <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Files &gt; Downloads</code> folder.</li>
+  <li class="leading-relaxed">Open <strong class="text-primary font-semibold">AltStore</strong>, switch to the <strong class="text-primary font-semibold">My Apps</strong> tab, tap the <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">+</code> button in the top-left corner, and select the <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> file.</li>
+  <li class="leading-relaxed">Keep <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">AltServer</code> running on your PC when charging on Wi-Fi (or activate the local <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">StosVPN</code> / <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">WireGuard</code> tunnel in <strong class="text-primary font-semibold">SideStore</strong>) so your 7-day timer resets automatically before expiration.</li>
+</ol>
+<div class="my-6 p-4 sm:p-5 rounded-r-xl bg-surface-2 border border-app border-l-4 border-l-emerald-500"><div class="text-[10px] font-mono font-bold uppercase tracking-widest text-emerald-400 mb-1.5">Pro Tip</div><p class="text-[13px] text-secondary leading-relaxed m-0">When a free Apple ID 7-day signature expires, <strong class="text-primary font-semibold">never delete the app icon from your Home Screen</strong> if you want to keep your local world saves. Simply re-sign the exact same <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">.ipa</code> in Sideloadly or tap <strong class="text-primary font-semibold">Refresh All</strong> in AltStore/SideStore — iOS restores launch access while keeping all <code class="px-1.5 py-0.5 rounded bg-surface-2 border border-app font-mono text-[12px] text-primary">Documents</code> save data intact.</p></div>
+<h2 id="recommended-verified-ipa-packages-to-test-first" class="text-lg sm:text-2xl font-bold text-primary mt-9 mb-3.5 pb-2.5 border-b border-app">Recommended Verified .IPA Packages to Test First</h2>
+
+        <div class="my-6 p-4 sm:p-5 bg-surface-2 border border-app rounded-2xl flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+            <div class="flex items-center gap-3.5 min-w-0">
+                <a href="/bloons-td-6" class="shrink-0 block overflow-hidden rounded-xl border border-app bg-surface">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ea/72/ecea728c-c718-b232-3078-98cbfd464349/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" class="w-14 h-14 object-cover" alt="Bloons TD 6" loading="lazy" onerror="this.src='/logo_shield.png'">
+                </a>
+                <div class="min-w-0">
+                    <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-app bg-surface text-primary"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.17-.54 2.84-1.34z"/></svg>iOS .IPA</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-[#3ddc84]/25 bg-[#3ddc84]/10 text-[#3ddc84]"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg>Android .APK</span></div>
+                    <a href="/bloons-td-6" class="text-primary hover:text-[#e11d48] transition font-bold text-sm sm:text-base block truncate">Bloons TD 6</a>
+                    <span class="text-[11px] font-mono text-muted block mt-0.5">Strategy · v57.4 · 200 MB</span>
+                    <div class="flex flex-wrap gap-1.5 mt-2"><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">Unlimited Money</span><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">Unlocked All Levels</span><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">No Ads</span></div>
+                </div>
+            </div>
+            <div class="w-full sm:w-auto shrink-0">
+                <a href="/bloons-td-6" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#e11d48] hover:bg-[#be123c] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Get Package</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="my-6 p-4 sm:p-5 bg-surface-2 border border-app rounded-2xl flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+            <div class="flex items-center gap-3.5 min-w-0">
+                <a href="/stardew-valley" class="shrink-0 block overflow-hidden rounded-xl border border-app bg-surface">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" class="w-14 h-14 object-cover" alt="Stardew Valley" loading="lazy" onerror="this.src='/logo_shield.png'">
+                </a>
+                <div class="min-w-0">
+                    <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-app bg-surface text-primary"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.17-.54 2.84-1.34z"/></svg>iOS .IPA</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-semibold border border-[#3ddc84]/25 bg-[#3ddc84]/10 text-[#3ddc84]"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg>Android .APK</span></div>
+                    <a href="/stardew-valley" class="text-primary hover:text-[#e11d48] transition font-bold text-sm sm:text-base block truncate">Stardew Valley</a>
+                    <span class="text-[11px] font-mono text-muted block mt-0.5">Simulation · v1.6.15.3 · 260 MB</span>
+                    <div class="flex flex-wrap gap-1.5 mt-2"><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">Unlimited Money</span><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">Unlocked All Levels</span><span class="text-[10px] font-medium px-2 py-0.5 rounded border border-app bg-surface text-secondary">No Ads</span></div>
+                </div>
+            </div>
+            <div class="w-full sm:w-auto shrink-0">
+                <a href="/stardew-valley" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#e11d48] hover:bg-[#be123c] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Get Package</span>
+                </a>
+            </div>
+        </div>
+<p class="mb-4 text-secondary leading-relaxed">If you run into verification popups after installation, read our dedicated troubleshooting walkthrough on <a href="/blog/fix-untrusted-enterprise-developer-ios-ipa-guide" class="text-[#e11d48] font-semibold hover:underline transition">fixing Untrusted Developer and Developer Mode prompts on iOS</a>.</p></div>
+      <section class="mt-10 pt-8 border-t border-app" id="faq-section"><h2 class="text-lg sm:text-xl font-bold text-primary tracking-tight mb-4">Frequently Asked Questions</h2><div class="space-y-3"><div class="bg-surface-2 border border-app rounded-xl overflow-hidden"><button type="button" onclick="const p=document.getElementById('faq-ans-0');p.classList.toggle('hidden');" class="w-full px-4 sm:px-5 py-3.5 text-left font-semibold text-primary text-xs sm:text-sm flex items-center justify-between gap-4">Does sideloading an .IPA file void my Apple warranty or jailbreak iOS?</button><div id="faq-ans-0" class="px-4 sm:px-5 pb-4 pt-1 text-xs sm:text-[13px] text-secondary leading-relaxed border-t border-app">No. Sideloading through Sideloadly, AltStore, or SideStore uses Apple's standard Xcode personal provisioning profile mechanism. Nothing in the iOS kernel or root filesystem is altered, and deleting the app removes it completely.</div></div><div class="bg-surface-2 border border-app rounded-xl overflow-hidden"><button type="button" onclick="const p=document.getElementById('faq-ans-1');p.classList.toggle('hidden');" class="w-full px-4 sm:px-5 py-3.5 text-left font-semibold text-primary text-xs sm:text-sm flex items-center justify-between gap-4">Why can I only install 3 .IPA apps at once on a free Apple ID?</button><div id="faq-ans-1" class="hidden px-4 sm:px-5 pb-4 pt-1 text-xs sm:text-[13px] text-secondary leading-relaxed border-t border-app">Apple limits free personal developer accounts to 3 active provisioned app bundles per device and 10 total App IDs per rolling 7-day window. Using Sideloadly drops AltStore's own app slot so all 3 slots can be games, or you can use SparseBox/LiveContainer on supported iOS versions.</div></div><div class="bg-surface-2 border border-app rounded-xl overflow-hidden"><button type="button" onclick="const p=document.getElementById('faq-ans-2');p.classList.toggle('hidden');" class="w-full px-4 sm:px-5 py-3.5 text-left font-semibold text-primary text-xs sm:text-sm flex items-center justify-between gap-4">What happens to my game saves after 7 days?</button><div id="faq-ans-2" class="hidden px-4 sm:px-5 pb-4 pt-1 text-xs sm:text-[13px] text-secondary leading-relaxed border-t border-app">Your save files remain stored inside the app sandbox as long as you do not uninstall the app. Re-signing the same bundle ID over the expired icon immediately unlocks the app with your progress intact.</div></div><div class="bg-surface-2 border border-app rounded-xl overflow-hidden"><button type="button" onclick="const p=document.getElementById('faq-ans-3');p.classList.toggle('hidden');" class="w-full px-4 sm:px-5 py-3.5 text-left font-semibold text-primary text-xs sm:text-sm flex items-center justify-between gap-4">Can I sideload .IPA files without owning a PC at all?</button><div id="faq-ans-3" class="hidden px-4 sm:px-5 pb-4 pt-1 text-xs sm:text-[13px] text-secondary leading-relaxed border-t border-app">Yes, if you use a personal developer certificate (.p12 + .mobileprovision) inside Feather or ESign, or if you reside in a region supporting notarized third-party marketplaces.</div></div></div></section>
+    </article>
+    <aside class="lg:col-span-4 space-y-6">
+      <div class="bg-surface border border-app rounded-2xl p-5">
+        <div class="text-[10px] font-mono font-bold uppercase tracking-widest text-[#e11d48] mb-2">Installation Quick Links</div>
+        <div class="space-y-2">
+          <a href="/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026" class="flex items-center justify-between p-2.5 rounded-xl bg-surface-2 border border-app hover:border-[#e11d48]/40 text-xs font-semibold text-primary"><span class="inline-flex items-center gap-2"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.17-.54 2.84-1.34z"/></svg>iPhone / iPad .IPA Video Guide</span></a>
+          <a href="/blog/how-to-install-mod-apk" class="flex items-center justify-between p-2.5 rounded-xl bg-surface-2 border border-app hover:border-[#e11d48]/40 text-xs font-semibold text-primary"><span class="inline-flex items-center gap-2"><span class="text-[#3ddc84]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg></span>Android .APK &amp; OBB Video Guide</span></a>
+        </div>
+      </div>
+      <div class="hidden lg:block bg-surface border border-app rounded-2xl p-5 sticky top-24"><h3 class="text-[10px] font-mono font-bold text-muted uppercase tracking-widest mb-3.5">On This Page</h3><ul class="space-y-2.5 text-xs text-secondary toc-list border-l border-app"><li><a href="#choosing-the-right-ios-signer-for-your-setup" class="hover:text-[#e11d48] transition block pl-3.5 py-0.5 border-l-2 border-transparent -ml-[1px] leading-snug">Choosing the Right iOS Signer for Your Setup</a></li><li><a href="#method-1-installing-ipa-games-via-sideloadly-windows-macos" class="hover:text-[#e11d48] transition block pl-3.5 py-0.5 border-l-2 border-transparent -ml-[1px] leading-snug">Method 1: Installing .IPA Games via Sideloadly (Windows &amp; macOS)</a></li><li><a href="#method-2-on-device-installation-refreshing-with-altstore-or-sidestore" class="hover:text-[#e11d48] transition block pl-3.5 py-0.5 border-l-2 border-transparent -ml-[1px] leading-snug">Method 2: On-Device Installation &amp; Refreshing with AltStore or SideStore</a></li><li><a href="#recommended-verified-ipa-packages-to-test-first" class="hover:text-[#e11d48] transition block pl-3.5 py-0.5 border-l-2 border-transparent -ml-[1px] leading-snug">Recommended Verified .IPA Packages to Test First</a></li></ul></div>
+    </aside>
+  </div>
+</div><!-- ── FOOTER ──────────────────────────────────────────────────────────────── -->
+<footer style="border-top:1px solid var(--app-border);margin-top:60px;padding:32px 20px;background:var(--app-surface-2)">
+  <div style="max-width:1240px;margin:0 auto">
+    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:14px">
+      <a href="/terms" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">Terms of Service</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/privacy" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">Privacy Policy</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/dmca" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">DMCA Disclaimer</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/cookie" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">Cookie Policy</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/contact" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">Contact Us</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/how-it-works" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">How it Works</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/faq" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">FAQ</a>
+      <span style="color:var(--app-border)">·</span>
+      <a href="/report" style="font-size:.72rem;color:var(--app-text-muted);font-weight:600;transition:color .15s" onmouseover="this.style.color='var(--app-accent)'" onmouseout="this.style.color='var(--app-text-muted)'">Report an Issue</a>
+    </div>
+    <p style="font-size:.68rem;color:var(--app-text-secondary);text-align:center;line-height:1.7;max-width:640px;margin:0 auto 10px">
+      ModKy provides technical setup guides, compatibility notes, and mobile package reviews. All trademarks, game names, and icons belong to their respective owners. Not affiliated with Apple Inc. or Google LLC.
+    </p>
+    <p style="font-size:.65rem;color:var(--app-text-secondary);text-align:center">&copy; 2026 ModKy — All rights reserved</p>
+  </div>
+</footer>
+
+<script>
+// Live search filter wired to header.php #blog-search
+window.filterArts = function(rawVal) {
+    const q = String(rawVal || '').toLowerCase().trim();
+    const cards = document.querySelectorAll('[data-art-card="1"]');
+    if (!cards.length) {
+        if (q.length >= 2 && event && event.type === 'change') {
+            window.location.href = '/blog?search=' + encodeURIComponent(q);
+        }
+        return;
+    }
+    let visible = 0;
+    cards.forEach(card => {
+        const hay = card.getAttribute('data-search') || '';
+        const match = !q || hay.includes(q);
+        card.style.display = match ? '' : 'none';
+        if (match) visible++;
+    });
+    const lab = document.getElementById('video-install-lab');
+    if (lab) lab.style.display = q ? 'none' : '';
+    const emptyBox = document.getElementById('live-search-empty');
+    if (emptyBox) emptyBox.classList.toggle('hidden', visible > 0);
+};
+
+// Enter key on #blog-search when viewing a single article redirects to /blog?search=...
+document.addEventListener('DOMContentLoaded', function() {
+    const bInput = document.getElementById('blog-search');
+    if (bInput) {
+        bInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && !document.querySelector('[data-art-card="1"]')) {
+                e.preventDefault();
+                const val = this.value.trim();
+                if (val) window.location.href = '/blog?search=' + encodeURIComponent(val);
+            }
+        });
+    }
+});
+
+// Smooth TOC scrolling + reading progress bar
+document.querySelectorAll('.toc-list a, details a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href') || '';
+        if (!href.startsWith('#')) return;
+        const targetEl = document.getElementById(href.substring(1));
+        if (targetEl) {
+            e.preventDefault();
+            window.scrollTo({ top: targetEl.getBoundingClientRect().top + window.scrollY - 88, behavior: 'smooth' });
+            history.pushState(null, null, href);
+        }
+    });
+});
+
+window.addEventListener('scroll', () => {
+    const bar = document.getElementById('read-progress-bar');
+    if (bar) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0) + '%';
+    }
+    let currentActive = '';
+    document.querySelectorAll('.prose h2[id]').forEach(sec => {
+        if (sec.getBoundingClientRect().top < 140) currentActive = sec.id;
+    });
+    if (currentActive) {
+        document.querySelectorAll('.toc-list a').forEach(a => {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + currentActive);
+        });
+    }
+}, { passive: true });
+</script>
+
+</body>
+</html>
