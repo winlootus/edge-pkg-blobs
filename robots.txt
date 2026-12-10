@@ -1,0 +1,142 @@
+# MODKY robots.txt - SEO & AEO Ready
+# Domain: https://modky.com
+# Updated: 2026-11-24
+
+User-agent: Googlebot
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /admin.html
+Disallow: /scraper_tool.php
+Disallow: /sync_cache_api.php
+Disallow: /cache/
+Disallow: /leads_store/
+Disallow: /cpa_engine_v3/
+Disallow: /dl/
+Disallow: /download.php
+Disallow: /download$
+Disallow: /download?
+Disallow: /lead_callback.php
+Disallow: /postback$
+Disallow: /postback?
+Disallow: /check$
+Disallow: /check?
+
+User-agent: Bingbot
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /admin.html
+Disallow: /scraper_tool.php
+Disallow: /sync_cache_api.php
+Disallow: /cache/
+Disallow: /leads_store/
+Disallow: /dl/
+Disallow: /download.php
+Disallow: /download$
+Disallow: /download?
+Disallow: /lead_callback.php
+Disallow: /postback$
+Disallow: /postback?
+Disallow: /check$
+Disallow: /check?
+
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /cache/
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /cache/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /cache/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /cache/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /cache/
+
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Disallow: /admin$
+Disallow: /admin/
+Disallow: /admin.html
+Disallow: /sync_cache_api.php
+Disallow: /cache/
+Disallow: /leads_store/
+Disallow: /check.php
+Disallow: /check_status.php
+Disallow: /postback.php
+Disallow: /lead_callback.php
+Disallow: /track.php
+Disallow: /content_scraper.php
+Disallow: /content_scraper_optimized.php
+Disallow: /download_scraper.php
+Disallow: /fetch_images.php
+Disallow: /updater.php
+Disallow: /version_updater.php
+Disallow: /auto_version_cron.php
+Disallow: /publisher_updater.php
+Disallow: /scrapper.html
+Disallow: /scraper.php
+Disallow: /scraper_tool.php
+Disallow: /research_tool.php
+Disallow: /add_games.php
+Disallow: /add_games_panel.html
+Disallow: /add_games_client.html
+Disallow: /cpa_engine_v3/
+Disallow: /dl/
+Disallow: /download.php
+Disallow: /download$
+Disallow: /download?
+Disallow: /postback$
+Disallow: /postback?
+Disallow: /check$
+Disallow: /check?
+
+Sitemap: https://modky.com/sitemap.xml
+Sitemap: https://modky.com/blog-sitemap.xml

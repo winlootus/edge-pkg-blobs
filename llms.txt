@@ -1,0 +1,39 @@
+# ModKy
+
+> ModKy (https://modky.com) is a verified Android MOD APK, premium MOD Apps, and non-jailbreak iOS IPA gaming directory hosting 3,988+ mobile releases with feature notes, SHA-256 build checks, installation guides, and regular version updates.
+
+## Main Pages
+
+- [ModKy Homepage](https://modky.com/): Browse 3,988+ Android MOD APKs, MOD Apps, and iOS IPA game releases.
+- [Editorial Setup & Install Guides](https://modky.com/blog): Step-by-step iOS IPA (no jailbreak) and Android MOD APK / OBB guides.
+- [Games Catalog](https://modky.com/games): Filter and search all verified MOD games by platform and genre.
+- [MOD Apps Library](https://modky.com/apps): Curated Android & iOS MOD apps across media, tools, and productivity.
+- [How It Works](https://modky.com/how-it-works): Verification and safe installation walkthrough.
+- [FAQ](https://modky.com/faq): Frequently asked questions on compatibility, updates, and safety.
+- [Contact & Update Requests](https://modky.com/contact): Report broken links or request package updates.
+
+## Popular Categories
+
+- [Action MOD Games](https://modky.com/category/action): Verified Action MOD APKs & iOS IPAs.
+- [Adventure MOD Games](https://modky.com/category/adventure): Verified Adventure MOD APKs & iOS IPAs.
+- [RPG MOD Games](https://modky.com/category/rpg): Verified RPG MOD APKs & iOS IPAs.
+- [Simulation MOD Games](https://modky.com/category/simulation): Verified Simulation MOD APKs & iOS IPAs.
+- [Racing MOD Games](https://modky.com/category/racing): Verified Racing MOD APKs & iOS IPAs.
+- [Strategy MOD Games](https://modky.com/category/strategy): Verified Strategy MOD APKs & iOS IPAs.
+
+## Popular Releases
+
+- [Roblox MOD APK & IPA](https://modky.com/roblox): Latest Roblox release notes and install steps.
+- [Minecraft MOD APK & IPA](https://modky.com/minecraft): Latest Minecraft Pocket Edition build notes and setup guide.
+- [Brawl Stars MOD APK & IPA](https://modky.com/brawl-stars): Private server build notes for Android & iOS.
+- [Subway Surfers MOD APK & IPA](https://modky.com/subway-surfers): Latest version details and features.
+- [Car Parking Multiplayer MOD APK & IPA](https://modky.com/car-parking-multiplayer): Latest build specifications and guide.
+- [Stardew Valley MOD APK & IPA](https://modky.com/stardew-valley): Latest version compatibility and install guide.
+- [Monopoly GO! MOD APK](https://modky.com/monopoly-go): Version details and installation instructions.
+- [Clash of Clans MOD APK & IPA](https://modky.com/clash-of-clans): Private server setup for Android & iOS.
+
+## Official Channels & Support
+
+- [ModKy Telegram Channel](https://t.me/MODKYGAMES): Instant release drop announcements.
+- [ModKy Sitemap](https://modky.com/sitemap.xml): Full XML index of all catalog and editorial pages.
+- Support Email: contact@modky.com
