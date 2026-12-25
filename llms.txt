@@ -1,0 +1,40 @@
+# ModKy — Verified Android MOD APK, Apps & iOS IPA Archive
+
+> ModKy (https://modky.com/) publishes documented release listings, compatibility matrices, installation guides, and checksum-tracked package metadata for Android (.apk / .xapk / .obb) and non-jailbreak iOS (.ipa) games and utility applications.
+
+## Core Architecture & Entry Points
+- **Home Catalog (Games & Trending):** https://modky.com/
+- **MOD Apps Library (Pro / Creator / Utility Apps):** https://modky.com/apps
+- **Editorial Setup Guides & Video Tutorials:** https://modky.com/blog
+- **FAQ & Compatibility Help:** https://modky.com/faq
+- **XML Sitemap Index:** https://modky.com/sitemap.xml
+
+## Distinct Page Templates (Games vs Apps)
+- **Game Pages (`https://modky.com/{game-slug}`):** Structured with `VideoGame` + `SoftwareApplication` JSON-LD, gameplay & control mechanics, APK/OBB/IPA compatibility matrix, 60/120 FPS notes, and category hubs across 12 genres (`/category/action`, `/category/adventure`, `/category/arcade`, `/category/board-card`, `/category/casino`, `/category/casual`, `/category/puzzle`, `/category/racing`, `/category/rpg`, `/category/simulation`, `/category/sports`, `/category/strategy`).
+- **App Pages (`https://modky.com/{app-slug}`):** Structured with `MobileApplication` JSON-LD, workflow capabilities by subcategory (Photo & Video, Music & Audio, Streaming, VPN & Tools, Productivity, Education), Free Official vs Client Build comparison matrix, and honest disclosure that server-side cloud AI / encrypted DRM remains server-validated.
+
+## Priority Apps & Flagship Releases
+- Video & Photo Apps: [CapCut Pro](https://modky.com/capcut-pro), [Adobe Lightroom](https://modky.com/adobe-lightroom-pro), [PicsArt Gold](https://modky.com/picsart-gold), [Alight Motion](https://modky.com/alight-motion-pro), [Canva Pro](https://modky.com/canva-pro), [InShot Pro](https://modky.com/inshot-pro), [Remini](https://modky.com/remini-pro)
+- Audio, Productivity & Security Apps: [Spotify](https://modky.com/spotify-premium), [Duolingo](https://modky.com/duolingo-super), [NordVPN](https://modky.com/nordvpn-premium), [CamScanner](https://modky.com/camscanner-pro), [Goodnotes](https://modky.com/goodnotes), [LumaFusion](https://modky.com/lumafusion)
+- Flagship Dual-Platform Games: [Roblox](https://modky.com/roblox), [Minecraft](https://modky.com/minecraft), [Brawl Stars](https://modky.com/brawl-stars), [Hitman Absolution](https://modky.com/hitman-absolution), [Clash of Critters](https://modky.com/clash-of-critters), [Highway Racer Pro](https://modky.com/highway-racer-pro), [Custom Cars Online Drive](https://modky.com/custom-cars-online-drive), [Stardew Valley](https://modky.com/stardew-valley), [GTA San Andreas](https://modky.com/gta-san-andreas), [Assetto Corsa Mobile](https://modky.com/assetto-corsa-mobile)
+
+## Technical Guides & Installation Docs
+- **iPhone & iPad .IPA Sideloading (No Jailbreak):** https://modky.com/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026
+- **Android .APK, .XAPK & OBB Guide:** https://modky.com/blog/how-to-install-mod-apk
+- **Fix Untrusted Enterprise Developer (iOS):** https://modky.com/blog/fix-untrusted-enterprise-developer-ios-ipa-guide
+- **Fix App Not Installed & Conflict Signatures (Android):** https://modky.com/blog/mod-apk-not-installing-fix
+- **Creator Apps Comparison (Android & iOS):** https://modky.com/blog/best-mod-apps-android-ios-2026
+
+## Access Model & Transparency
+- ModKy discloses when server-side subscriptions, multiplayer anticheat, or cloud AI quotas cannot be bypassed locally.
+- Package downloads unlock after completing 1 optional quick verification step (maximum 2 offers displayed; never multi-step chains).
+- No fabricated review ratings (`AggregateRating`) or `$0` commercial offers are injected into Schema.org markup.
+
+## Official Channels & Support
+- Editorial Support: `contact@modky.com` (https://modky.com/contact)
+- Telegram Channel: https://t.me/MODKYGAMES
+- Instagram: https://www.instagram.com/modkygames/
+- Pinterest: https://www.pinterest.com/ModKy_off/
+- TikTok: https://www.tiktok.com/@modkygames
+- Facebook: https://www.facebook.com/profile.php?id=61597393119356
+- Reddit: https://www.reddit.com/user/modky_off/

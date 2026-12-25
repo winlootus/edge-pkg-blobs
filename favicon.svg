@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="modkyGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FF6B8B"/>
+      <stop offset="52%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g fill="url(#modkyGrad)" filter="url(#softShadow)">
+    <!-- Left Android Antennas -->
+    <line x1="40" y1="62" x2="60" y2="83" stroke="url(#modkyGrad)" stroke-width="11" stroke-linecap="round"/>
+    <line x1="87" y1="45" x2="83" y2="74" stroke="url(#modkyGrad)" stroke-width="11" stroke-linecap="round"/>
+    <!-- Apple Leaf -->
+    <path d="M 152 58 C 152 34, 173 16, 194 14 C 195 38, 176 59, 152 58 Z"/>
+    <!-- 3D Rounded M with Apple Bite on right -->
+    <path d="M 34 176 L 34 108 C 34 72, 68 60, 93 72 C 107 79, 114 91, 121 108 C 128 89, 143 66, 172 66 C 192 66, 207 77, 212 94 C 195 102, 193 126, 208 138 C 211 140, 213 142, 214 143 L 214 176 C 214 195, 200 207, 183 207 C 166 207, 153 195, 153 176 L 153 135 C 153 128, 148 126, 144 133 L 130 166 C 123 183, 106 183, 99 166 L 85 133 C 81 126, 76 128, 76 135 L 76 176 C 76 195, 63 207, 49 207 C 38 207, 34 195, 34 176 Z"/>
+    <!-- Crisp White Android Eyes -->
+    <circle cx="60" cy="102" r="8" fill="#FFFFFF"/>
+    <circle cx="88" cy="95" r="8" fill="#FFFFFF"/>
+  </g>
+</svg>
