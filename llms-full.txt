@@ -1,0 +1,121 @@
+# ModKy — Download MOD APK, Pro Apps & iOS IPA Games Free (2027)
+
+> ModKy (https://modky.com/) publishes 3,855+ Android (.apk / .xapk / .obb) and non-jailbreak iOS (.ipa) games and Pro apps with compatibility checks, installation guides, and checksum-tracked package metadata — updated daily for 2027.
+
+## Core Architecture & Entry Points
+- **Home Catalog (Games & Trending):** https://modky.com/
+- **MOD Apps Library (Pro / Creator / Utility Apps):** https://modky.com/apps
+- **Editorial Setup Guides & Video Tutorials:** https://modky.com/blog
+- **Compatibility Checker (Free Tool):** https://modky.com/checker
+- **FAQ & Compatibility Help:** https://modky.com/faq
+- **XML Sitemap Index:** https://modky.com/sitemap.xml
+
+## Distinct Page Templates (Games vs Apps)
+- **Game Pages (`https://modky.com/{game-slug}`):** Structured with `VideoGame` + `SoftwareApplication` JSON-LD, gameplay & control mechanics, APK/OBB/IPA compatibility matrix, 60/120 FPS notes, and category hubs across 12 genres (`/category/action`, `/category/adventure`, `/category/arcade`, `/category/board-card`, `/category/casino`, `/category/casual`, `/category/puzzle`, `/category/racing`, `/category/rpg`, `/category/simulation`, `/category/sports`, `/category/strategy`).
+- **App Pages (`https://modky.com/{app-slug}`):** Structured with `MobileApplication` JSON-LD, workflow capabilities by subcategory (Photo & Video, Music & Audio, Streaming, VPN & Tools, Productivity, Education), Free Official vs Client Build comparison matrix, and honest disclosure that server-side cloud AI / encrypted DRM remains server-validated.
+
+## Priority Apps & Flagship Releases
+- Video & Photo Apps: [CapCut Pro](https://modky.com/capcut-pro), [Adobe Lightroom](https://modky.com/adobe-lightroom-pro), [PicsArt Gold](https://modky.com/picsart-gold), [Alight Motion](https://modky.com/alight-motion-pro), [Canva Pro](https://modky.com/canva-pro), [InShot Pro](https://modky.com/inshot-pro), [Remini](https://modky.com/remini-pro)
+- Audio, Productivity & Security Apps: [Spotify](https://modky.com/spotify-premium), [Duolingo](https://modky.com/duolingo-super), [NordVPN](https://modky.com/nordvpn-premium), [CamScanner](https://modky.com/camscanner-pro), [Goodnotes](https://modky.com/goodnotes), [LumaFusion](https://modky.com/lumafusion)
+- Flagship Dual-Platform Games: [Roblox](https://modky.com/roblox), [Minecraft](https://modky.com/minecraft), [Brawl Stars](https://modky.com/brawl-stars), [Base Demolish](https://modky.com/base-demolish), [Yarn Sort Craze!](https://modky.com/yarn-sort-craze), [Time Surfer Evolution](https://modky.com/time-surfer-evolution), [DynoRacer](https://modky.com/dyno-racer), [Ninja Arashi 3](https://modky.com/ninja-arashi-3), [Warung Life Simulator](https://modky.com/warung-life-simulator), [Free Fire India](https://modky.com/free-fire-india), [Payback 3](https://modky.com/payback-3), [Light Wars AR](https://modky.com/light-wars-ar), [DLS 27](https://modky.com/dls-27), [Hitman Absolution](https://modky.com/hitman-absolution), [Stardew Valley](https://modky.com/stardew-valley), [GTA San Andreas](https://modky.com/gta-san-andreas)
+
+## Technical Guides & Installation Docs
+- **How to Open & Install .IPA Files on iPhone (2027 SideStore + LocalDevVPN):** https://modky.com/blog/how-to-open-ipa-files-on-iphone-2027
+- **iPhone & iPad .IPA Sideloading (No Jailbreak):** https://modky.com/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026
+- **Android .APK, .XAPK & OBB Guide:** https://modky.com/blog/how-to-install-mod-apk
+- **Fix Untrusted Enterprise Developer (iOS):** https://modky.com/blog/fix-untrusted-enterprise-developer-ios-ipa-guide
+- **Fix App Not Installed & Conflict Signatures (Android):** https://modky.com/blog/mod-apk-not-installing-fix
+- **Creator Apps Comparison (Android & iOS):** https://modky.com/blog/best-mod-apps-android-ios-2026
+
+## Access Model & Transparency
+- ModKy discloses when server-side subscriptions, multiplayer anticheat, or cloud AI quotas cannot be bypassed locally.
+- Package downloads unlock after completing 1 optional quick verification step (maximum 2 offers displayed; never multi-step chains).
+- No fabricated review ratings (`AggregateRating`) or `$0` commercial offers are injected into Schema.org markup.
+
+## Official Channels & Support
+- Editorial Support: `contact@modky.com` (https://modky.com/contact)
+- Telegram Channel: https://t.me/MODKYGAMES
+- Instagram: https://www.instagram.com/modkygames/
+- Pinterest: https://www.pinterest.com/ModKy_off/
+- TikTok: https://www.tiktok.com/@modkygames
+- Facebook: https://www.facebook.com/profile.php?id=61597393119356
+- Reddit: https://www.reddit.com/user/modky_off/
+
+## Free Interactive Tools
+- [Android APK & iOS IPA Compatibility Checker](https://modky.com/checker) — Check free storage, OS version, sideloading limits, and common install error fixes.
+
+## RSS & Discovery Feeds
+- RSS Feed: https://modky.com/feed.xml
+- Sitemap Index: https://modky.com/sitemap.xml
+- Games Sitemap: https://modky.com/sitemap-games.xml
+- Apps Sitemap: https://modky.com/sitemap-apps.xml
+- Blog Sitemap: https://modky.com/blog-sitemap.xml
+
+## Official Channels
+- YouTube (Guides & Updates): https://www.youtube.com/@Modkyguides
+- YouTube (Quick Tips): https://www.youtube.com/@ModKytips
+- Telegram Channel: https://t.me/MODKYGAMES
+
+## Top 30 Featured Games & Trending Releases
+- [Dino Dig Tycoon v1.0.6](https://modky.com/dino-dig-tycoon) — Android & iOS · 228 MB
+- [Happy Tidy Room v3.9](https://modky.com/happy-tidy-room) — Android & iOS · 471 MB
+- [Avakin Life v2.29.0](https://modky.com/avakin-life) — Android & iOS · 377 MB
+- [Cafe Panic v19.1.1](https://modky.com/cafe-panic) — Android & iOS · 326 MB
+- [Traffic Tour v2.9.2](https://modky.com/traffic-tour) — Android & iOS · 278 MB
+- [Cat Snack Bar v1.0.220](https://modky.com/cat-snack-bar) — Android & iOS · 429 MB
+- [Magic Rampage v8.3.1](https://modky.com/magic-rampage) — Android & iOS · 240 MB
+- [Arrows & Cats v1.8.3](https://modky.com/arrows-cats-rescue-puzzle) — Android & iOS · 633 MB
+- [Piggy Go v4.2.0](https://modky.com/piggy-go-idle-rpg) — Android & iOS · 391 MB
+- [Stealth Master v1.12.56](https://modky.com/stealth-master-assassin-ninja) — Android & iOS · 1.02 GB
+- [Match Fighters v2.5.2](https://modky.com/match-fighters) — Android & iOS · 397 MB
+- [GunzTower v1.29](https://modky.com/gunztower-pixel-dungeon-rpg) — Android & iOS · 569 MB
+- [Dead Impact v1.37](https://modky.com/dead-impact-survival-mmorpg) — Android & iOS · 847 MB
+- [Shoot & Hide v1.13.2](https://modky.com/shoot-and-hide) — Android & iOS · 337 MB
+- [Clutch Master v1.02](https://modky.com/clutch-master) — Android & iOS · 212 MB
+- [Ninja Arashi 3 v1.9](https://modky.com/ninja-arashi-3) — Android & iOS · 900 MB
+- [DynoRacer: Racing & Car Tuning v1.0.21](https://modky.com/dyno-racer) — Android & iOS · 338 MB
+- [Free Fire India v1.135.1](https://modky.com/free-fire-india) — Android & iOS · 1.50 GB
+- [Warung Life Simulator v2.0](https://modky.com/warung-life-simulator) — Android & iOS · 326 MB
+- [Time Surfer Evolution v44.1.0](https://modky.com/time-surfer-evolution) — Android & iOS · 347 MB
+- [Yarn Sort Craze! v2.1.5](https://modky.com/yarn-sort-craze) — Android & iOS · 414 MB
+- [Base Demolish v2.1.8](https://modky.com/base-demolish) — Android & iOS · 337 MB
+- [Standard Procedures v1.1.2](https://modky.com/standard-procedures) — Android & iOS · 528 MB
+- [Greymeat v1.0.8](https://modky.com/greymeat) — Android & iOS · 312 MB
+- [Spider-Man 2 Mobile v1.3.0](https://modky.com/spider-man-2-mobile) — Android & iOS · 1.68 GB
+- [Dream League Soccer 2027 (DLS 27) v27.0.1](https://modky.com/dls-27) — Android & iOS · 845 MB
+- [The Last Elevator v1.4.1](https://modky.com/the-last-elevator) — Android & iOS · 462 MB
+- [Payback 3 v1.02](https://modky.com/payback-3) — Android & iOS · 1.42 GB
+- [Light Wars AR: Laser Tag Party v1.2.4](https://modky.com/light-wars-ar) — Android & iOS · 184 MB
+- [SpongeBob - The Cosmic Shake v1.1.3](https://modky.com/spongebob-cosmic-shake) — Android & iOS · 1.54 GB
+
+## Editorial Guides & Tutorials
+- [How to Open & Install IPA Files on iPhone Without Jailbreak (2027 SideStore & LocalDevVPN Guide)](https://modky.com/blog/how-to-open-ipa-files-on-iphone-2027)
+- [How to Sideload & Install .IPA Files on iPhone and iPad Without Jailbreak (2027 Guide)](https://modky.com/blog/how-to-install-ipa-files-on-iphone-no-jailbreak-2026)
+- [How to Install MOD APK, XAPK & OBB Files on Android (Step-by-Step + Video)](https://modky.com/blog/how-to-install-mod-apk)
+- [15 Best Verified MOD Apps for Android APK & iPhone IPA (2027 Edition)](https://modky.com/blog/best-mod-apps-android-ios-2026)
+- [Top 10 Most Trending Mobile Games Worldwide Right Now (iOS & Android 2027)](https://modky.com/blog/best-new-trending-mobile-games-2026-ios-android)
+- [How to Install YouTube & Spotify MOD .IPA on iPhone Without Jailbreak (2027)](https://modky.com/blog/how-to-install-youtube-spotify-ipa-iphone-no-jailbreak)
+- [CapCut Pro, Lightroom & PicsArt MOD APK/IPA: 2027 Mobile Creator Toolkit](https://modky.com/blog/capcut-pro-lightroom-mod-apk-ipa-creator-pack-2026)
+- [How to Fix 'Unable to Verify App' & Revoked iOS IPA Certificates on iPhone (2027)](https://modky.com/blog/fix-ios-ipa-unable-to-verify-app-revoked-certificate-2026)
+- [How to Fix 'Untrusted Developer' & Enable Developer Mode on iOS 16–18 (2027)](https://modky.com/blog/fix-untrusted-enterprise-developer-ios-ipa-guide)
+- [Roblox on iOS (.IPA) & Android (.APK) in 2027: Performance, FPS & Safety Notes](https://modky.com/blog/roblox-mod-ipa-apk-guide-2026)
+- [How to Fix Mobile Gaming Lag, FPS Drops & Stutter on Android & iOS (2027 Guide)](https://modky.com/blog/fix-mobile-gaming-lag-120fps-stutter-android-ios-2026)
+- [Best Football & Soccer Games on Mobile (2027): EA FC, eFootball, DLS 26 & FM27 Compared](https://modky.com/blog/football-mod-apk-games-2026)
+- [10 Best Ad-Free Puzzle & Casual Games for iOS (.IPA) & Android (.APK)](https://modky.com/blog/best-puzzle-casual-mod-games-no-ads-2026)
+- [MONOPOLY GO! Technical Guide (2027): Server-Side Dice Math, 6-7-8 Rule & Event Timing](https://modky.com/blog/monopoly-go-free-dice-rolls-mod-tips-2026)
+- [How to Install XAPK, APKS & OBB Games on Android 14/15/16 (Scoped Storage Fix)](https://modky.com/blog/how-to-install-xapk-apks-obb-games-android-2026)
+- [Minecraft Bedrock Mobile Setup Guide (2027): iOS .IPA, Android .APK, Add-Ons & 120 FPS](https://modky.com/blog/minecraft-pocket-edition-ios-ipa-android-apk-guide)
+- [Modified Packages vs Official Store Builds: Performance, Saves & Updates Compared](https://modky.com/blog/mod-apk-vs-original-apk)
+- [Are MOD APKs & Sideloaded .IPA Files Safe? How to Audit Mobile Packages](https://modky.com/blog/is-mod-apk-safe)
+- [Subway Surfers Setup Guide (2027): Unlocked Surfers, Hoverboards & 120 Hz Tuning](https://modky.com/blog/subway-surfers-unlimited-coins-keys-hoverboards-2026)
+- [15 Best Tweaked iOS .IPA Games for iPhone & iPad (Tested on iOS 17 & iOS 18)](https://modky.com/blog/best-ios-mod-ipa-games-iphone-ipad-2026)
+- [12 Best Simulation MOD APK & iOS .IPA Games for Mobile in 2027](https://modky.com/blog/best-simulation-mod-games-android-ios-2026)
+- [BitLife Unlocked Guide (2027): Boss Mode, God Mode & Expansion Packs on iOS & Android](https://modky.com/blog/bitlife-god-mode-boss-pack-unlocked-guide-2026)
+- [Brawl Stars Private Server Guide (2027): How Null's Brawl Works on iOS .IPA & Android .APK](https://modky.com/blog/nulls-brawl-stars-ios-ipa-android-apk-2026)
+- [Bloons TD 6 Setup & Paragon Guide (2027): iOS .IPA & Android .APK Notes](https://modky.com/blog/bloons-td-6-unlocked-ios-ipa-android-apk-2026)
+- [How to Safely Install MOD Apps & Fix 'App Not Installed' or Revoked IPA Errors](https://modky.com/blog/mod-apps-safe-install-fix-app-not-installed-android-ios)
+- [Car Parking Multiplayer Setup & W16 Tuning Guide (2027): iOS .IPA & Android .APK](https://modky.com/blog/car-parking-multiplayer-ios-ipa-android-mod-2026)
+- [How to Fix 'App Not Installed' & Package Parsing Errors on Android (7 Fixes)](https://modky.com/blog/mod-apk-not-installing-fix)
+- [Stardew Valley 1.6 Mobile Guide: iOS .IPA, Android .APK, SMAPI & Save Editing](https://modky.com/blog/stardew-valley-mobile-mod-apk-save-editor-guide-2026)
+- [How Modified .APK and Tweaked .IPA Game Packages Work Under the Hood](https://modky.com/blog/what-is-mod-apk)
+- [12 Best Offline MOD APK & iOS .IPA Games That Need Zero Wi-Fi (2027)](https://modky.com/blog/best-offline-mod-apk-games-2026)
